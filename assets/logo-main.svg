@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-label="Martini main logo">
+<rect width="900" height="360" rx="36" fill="#12060f"/>
+<g transform="translate(70,58)" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M0 0 H210 L105 112 Z" fill="#FF5500"/><path d="M105 112 V205 M48 218 H162"/><path d="M36 -22 L138 64" stroke="#9bc53d"/></g>
+<circle cx="208" cy="122" r="21" fill="#9bc53d" stroke="#fff" stroke-width="5"/>
+<text x="330" y="165" font-family="Arial,Helvetica,sans-serif" font-size="84" font-weight="800" letter-spacing="12" fill="#ffffff">MARTINI</text>
+<text x="335" y="225" font-family="Arial,Helvetica,sans-serif" font-size="27" font-style="italic" fill="#FF8A50">With gratitude to VODKA, we pour Martini.</text>
+<text x="335" y="275" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#ffffff" opacity=".8">by Dada OO Seven</text>
+</svg>
