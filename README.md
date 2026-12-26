@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Martini banner — orange coupe glass, slogan, by Dada OO Seven" width="100%">
+<img src="assets/logo-main.webp" alt="Martini real logo" width="760">
 
-<img src="assets/logo-emblem.svg" alt="Martini emblem logo" width="180">
+<img src="assets/github-avatar-500.png" alt="Martini emblem logo" width="180">
 
 # 🍸 MARTINI
 
@@ -35,7 +35,7 @@ Martini takes the translator that runs your game on PC and makes it **lighter, c
 One plain file, one plain menu. No launcher maze, no shouting — just a lighter, calmer VODKA.
 
 <div align="center">
-<img src="assets/logo-main.svg" alt="Martini main logo — orange coupe glass and wordmark by Dada OO Seven" width="720">
+<img src="assets/logo-main.webp" alt="Martini main logo — orange coupe glass and wordmark by Dada OO Seven" width="720">
 </div>
 
 > [!WARNING]
@@ -133,7 +133,7 @@ flowchart LR
 ## 🌴 Leonida Noir
 
 <div align="center">
-<img src="assets/leonida-noir.svg" alt="Leonida Noir poster — neon palms, orange sun and coupe glass" width="100%">
+<img src="assets/Leonida-Noir-Poster.jpg" alt="Leonida Noir poster — neon palms, orange sun and coupe glass" width="100%">
 </div>
 
 > *Neon-soaked night: pink and cyan signage glowing over palm silhouettes and a wet coastal boulevard, a coupe glass catching the light in the foreground. Vice-city glamour, poured calm — dark glass, bright neon, one olive.* 🍸
@@ -144,10 +144,10 @@ Leonida Noir is Martini's signature look: Miami neon over dark glass, with orang
 
 | Asset | Use |
 |---|---|
-| [`assets/banner.svg`](assets/banner.svg) | README banner |
-| [`assets/logo-main.svg`](assets/logo-main.svg) | Main logo / wordmark |
-| [`assets/logo-emblem.svg`](assets/logo-emblem.svg) | Emblem / icon |
-| [`assets/leonida-noir.svg`](assets/leonida-noir.svg) | Leonida Noir poster |
+| [`assets/logo-main.webp`](assets/logo-main.webp) | Real logo / banner |
+| [`assets/logo-main.webp`](assets/logo-main.webp) | Main logo / wordmark |
+| [`assets/github-avatar-500.png`](assets/github-avatar-500.png) | Repo logo / avatar |
+| [`assets/Leonida-Noir-Poster.jpg`](assets/Leonida-Noir-Poster.jpg) | Leonida Noir poster |
 
 ## 🙏 Credits
 
@@ -171,7 +171,7 @@ Leonida Noir is Martini's signature look: Miami neon over dark glass, with orang
 
 <div align="center">
 
-<img src="assets/logo-emblem.svg" alt="Martini emblem logo" width="96">
+<img src="assets/github-avatar-500.png" alt="Martini emblem logo" width="96">
 
 ### 🍸 *With gratitude to VODKA, we pour Martini.*
 
@@ -179,6 +179,6 @@ Leonida Noir is Martini's signature look: Miami neon over dark glass, with orang
 
 [🌐 Website](https://dada-0007.github.io/martini/) · [📦 Releases](https://github.com/Dada-0007/martini/releases) · [👤 @Dada-0007](https://github.com/Dada-0007)
 
-<img src="assets/banner.svg" alt="Martini banner" width="100%">
+<img src="assets/logo-main.webp" alt="Martini real logo" width="520">
 
 </div>
