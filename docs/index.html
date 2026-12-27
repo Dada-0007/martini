@@ -1,66 +1,158 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Martini — A lighter, calmer build of VODKA</title>
-<meta name="description" content="Martini: a lighter, calmer build of VODKA with a launcher anyone can use.">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Martini 6.2.1 by Dada OO Seven — Small card? Pull up a chair.</title>
+<meta name="description" content="Martini 6.2.1, developed on VODKA 0.9.2, its last release. Free forever, GPL-3.0. 30 real fps calm streets, 27-29 busy, 108-124 shown. 6 GB: 40 fps in city driving, no DLSS, no frame generation.">
+<meta name="claude:search" content="Website of Martini 6.2.1 by Dada OO Seven, a free, open source game launcher for PC developed on VODKA 0.9.2, its last release, made first for small graphics cards. Pick your card's glass, try the full screen demo, see real measured frame rates, every feature, the Crew mods, install steps and questions. Sunset purple and orange cocktail-bar look.">
+<meta name="viewport" content="width=device-width"><link rel="icon" href="icon.png">
 <style>
-:root{color-scheme:dark;--bg:#0b0f14;--panel:#121a22;--ink:#e8f1f2;--muted:#a9bcc2;--olive:#9bc53d;--neon:#ff4fa3;--cyan:#35d3e8}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(1000px 500px at 80% -10%,#233447,transparent),var(--bg);color:var(--ink);line-height:1.6}
-main{max-width:980px;margin:0 auto;padding:48px 20px 72px}h1{font-size:clamp(3rem,9vw,6rem);letter-spacing:.18em;margin:.1em 0}h2{margin-top:2.2em;border-bottom:1px solid #26343f;padding-bottom:.3em}
-.slogan{font-size:1.35rem;color:var(--olive);font-style:italic}.lede{font-size:1.2rem;color:var(--muted);max-width:46em}
-.badges span{display:inline-block;border:1px solid #35505c;border-radius:999px;padding:.2em .8em;margin:.2em .3em .2em 0;background:var(--panel)}
-.poster{margin:2em 0;padding:2.2em;border-radius:18px;background:linear-gradient(160deg,#1a0f24,#3b1030 45%,#0d2b33);border:1px solid #4a2b4d;box-shadow:0 0 42px rgba(255,79,163,.22)}
-.poster h2{border:0;margin-top:0;color:var(--neon);letter-spacing:.12em}.poster .glass{font-size:4rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.card{background:var(--panel);border:1px solid #22313d;border-radius:14px;padding:18px}
-table{border-collapse:collapse;width:100%}th,td{border:1px solid #26343f;padding:8px 12px;text-align:left}th{background:var(--panel)}
-a{color:var(--cyan)}footer{margin-top:3em;color:var(--muted);font-size:.95rem}
+@font-face{font-family:Clash;src:url(clash-display-medium.woff2);font-weight:500}@font-face{font-family:Clash;src:url(clash-display-semibold.woff2);font-weight:600}@font-face{font-family:Clash;src:url(clash-display-bold.woff2);font-weight:700}
+:root{color-scheme:dark;--night:#1a0b2e;--plum:#3a1558;--deep:#0d0518;--sun:#ff5400;--gold:#ffcf6b;--soft:#f0dcf0}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--night);color:#fff;font:500 17px/1.6 Clash,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0;text-wrap:balance}h1,h2{font-weight:700;line-height:1.05;letter-spacing:-.015em}h2{font-size:clamp(32px,4.6vw,52px)}h3{font-size:20px;font-weight:600;line-height:1.3}p{color:var(--soft);max-width:62ch;text-wrap:pretty}
+.in{width:min(1240px,100% - 40px);margin-inline:auto}section{padding-block:clamp(64px,9vw,120px)}.lead{margin-top:16px;font-size:19px}
+a{color:inherit}button{font:inherit;color:inherit}:focus-visible{outline:3px solid var(--gold);outline-offset:3px}img{max-width:100%;height:auto;display:block}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border:0;border-radius:18px;font-weight:600;text-decoration:none;cursor:pointer;background:#ffffff26;box-shadow:inset 0 0 0 1px #ffffff59;transition:transform .25s cubic-bezier(.16,1,.3,1),background .2s}.btn:hover{transform:translateY(-2px);background:#ffffff38}.main{background:var(--sun);color:#2a0b12;box-shadow:none}.main:hover{background:#ff8149}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+nav{position:fixed;z-index:9;inset:14px 0 auto;pointer-events:none}nav .in{pointer-events:auto;display:flex;align-items:center;gap:6px;padding:8px 10px 8px 20px;border-radius:22px;background:#3a1558c9;backdrop-filter:blur(16px);box-shadow:inset 0 0 0 1px #ffffff2e,0 12px 40px #0005}
+nav img{height:44px}nav .logo{margin-inline-end:auto}nav a{padding:10px 12px;text-decoration:none;font-size:15px;border-radius:12px}nav a:hover{background:#ffffff1f}nav .main{min-height:44px;padding:0 18px}
+@media(max-width:860px){nav a:not(.logo):not(.main){display:none}}
+.hero{position:relative;padding:130px 0 60px;background:radial-gradient(80% 60% at 70% 30%,#c22c7c55,transparent),linear-gradient(var(--plum),var(--night))}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(44px,6.8vw,88px)}.hero p{font-size:clamp(17px,1.7vw,21px);color:#fff;margin-top:20px}.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero figure{margin:0;position:relative}.hero figure img{border-radius:26px;box-shadow:0 40px 120px #ff6a2b40,0 0 0 1px #ffffff26}
+.tag{display:inline-block;margin-bottom:18px;padding:6px 14px;border-radius:999px;background:#ffffff1f;font-size:14px;font-weight:600;color:var(--gold)}
+.small{font-size:14px;color:#d8bfdc;margin-top:16px}
+@media(max-width:900px){.hero .in{grid-template-columns:minmax(0,1fr)}}
 </style>
-</head>
-<body>
-<main>
-<p class="slogan">With gratitude to VODKA, we pour Martini.</p>
-<h1>MARTINI</h1>
-<p class="lede">A lighter, calmer build of VODKA with a launcher anyone can use. One plain file, one plain menu. No launcher, no mods — just a lighter, calmer VODKA.</p>
-<p class="badges"><span>Latest: Martini 9.5</span><span>Unofficial community project</span><span>AMD / Intel: Experimental</span><span>GPL-3.0</span></p>
+<nav><div class="in"><a class="logo" href="#top" aria-label="Martini"><img src="logo.webp" alt="Martini by Dada OO Seven"></a><a href="#glass">Your card</a><a href="#numbers">Numbers</a><a href="#menu">Features</a><a href="#crew">The Crew</a><a href="#pour">Install</a><a href="#ask">Questions</a><a href="https://github.com/Dada-0007/martini">GitHub</a><a class="btn main" href="https://github.com/Dada-0007/martini/releases/download/v6.2.1/Martini-6.2.1-win64.zip">Download</a></div></nav>
+<header class="hero" id="top"><div class="in"><div>
+<span class="tag">Martini 6.2.1 · free · open source</span>
+<h1><span style="display:block">Small card?</span><span style="display:block">Pull up</span><span style="display:block">a chair.</span></h1>
+<p>Developed on VODKA 0.9.2, its last release, shaken until 8 GB felt like plenty. Made first for small graphics cards, and it pours a better picture on big ones too.</p>
+<div class="cta"><a class="btn main" href="https://github.com/Dada-0007/martini/releases/download/v6.2.1/Martini-6.2.1-win64.zip">Download 6.2.1</a><a class="btn" href="https://github.com/Dada-0007/martini/releases/tag/v6.2.1">Release 6.2.1</a><a class="btn" href="#glass">What will my card do?</a></div>
+<p class="small">Windows 10 or 11 · NVIDIA RTX · your own copy of the game · free forever · GPL-3.0</p></div>
+<figure><img src="hero.webp" alt="A martini glass on a sunset gradient beside the Martini logo" width="1400" height="630"></figure></div></header>
 
-<section class="poster" aria-label="Leonida Noir poster description">
-<div class="glass" aria-hidden="true">🍸</div>
-<h2>LEONIDA NOIR</h2>
-<p>The Leonida Noir poster: a neon-soaked night scene — pink and cyan signage glowing over palm silhouettes and a wet coastal boulevard, a coupe glass catching the light in the foreground. Vice-city glamour, poured calm: dark glass, bright neon, one olive.</p>
-</section>
+<style>
+#story{background:var(--night)}#story .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,90px);align-items:start}
+#story p+p{margin-top:16px}.money{margin-top:28px;padding:24px 26px;border-radius:22px;background:#ffffff12;box-shadow:inset 0 0 0 1px #ffffff26}.money b{display:block;font-size:22px;color:#fff;margin-bottom:6px}
+@media(max-width:820px){#story .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="story"><div class="in"><h2>I have an 8 GB card. To me, that is a big card.</h2><div>
+<p>I saved for it. I say good night to it. Then the internet told me 8 GB is "not enough".</p>
+<p>So I took VODKA 0.9.2, its last release, and kept developing it until my card stopped crying. That is Martini: one stubborn person, hours when normal people sleep, and a launcher for everyone who ever turned the settings down and called it an artistic choice.</p>
+<p>Small card? This is for you, first. Monster card? Sit down, there is a glass for you too.</p>
+<div class="money"><b>Price: free. Forever.</b><p>I am not waiting for anyone's money. But if it is just sitting there, looking bored… I won't fight you.</p></div></div></div></section>
 
-<h2>What it is</h2>
-<p>Martini is a lighter, calmer build of VODKA with a launcher anyone can use. What VODKA does in ten pages, Martini does in one — frame rate first, nothing shouting.</p>
+<style>
+#glass{background:linear-gradient(var(--sun),#ff8f4a);color:#2a0b12}#glass p{color:#3d1118}
+.pick{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0}.pick button{min-height:52px;padding:0 22px;border:0;border-radius:999px;background:#2a0b1224;color:#2a0b12;font-weight:600;cursor:pointer}.pick [aria-pressed=true]{background:#2a0b12;color:#fff}
+#out{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);padding:clamp(24px,4vw,48px);border-radius:28px;background:#2a0b12;color:#fff}#out p{color:#ffe0d2}#out strong{display:block;font-size:clamp(28px,4vw,46px);line-height:1.1;font-weight:700;margin-bottom:14px}
+#out dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 20px}#out dt,#out dd{margin:0;padding:11px 0;border-top:1px solid #ffffff2b}#out dd{text-align:end;color:var(--gold);font-weight:600}
+@media(max-width:760px){#out{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="glass"><div class="in"><h2>Pick your glass</h2><p class="lead">Press your card's memory. Martini reads your card, sets everything in one press, and gives you an Undo. Every normal graphics setting stays yours to turn.</p>
+<div class="pick" id="pick" role="group" aria-label="Card memory"></div><div id="out" aria-live="polite"></div></div></section>
 
-<h2>Features</h2>
-<div class="grid">
-<div class="card"><h3>One plain menu</h3><p>Everything on one page: frame guard, DLSS quality, frame generation, VRAM reserve, and the mod list.</p></div>
-<div class="card"><h3>Frame guard</h3><p>DLSS leads, frame generation follows — with memory and card-reserve safeguards.</p></div>
-<div class="card"><h3>Glass &amp; colour</h3><p>A dark, glassy interface with calm colours, tuned settings layout, and continued community fixes.</p></div>
-<div class="card"><h3>AMD / Intel — Experimental</h3><p>Support beyond NVIDIA is experimental. Expect rough edges on AMD and Intel graphics.</p></div>
-</div>
+<style>
+#numbers{background:var(--deep)}.stats{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(20px,3vw,40px)}
+.stats li{padding-top:20px;border-top:4px solid var(--sun)}.stats b{display:block;font-size:clamp(44px,6vw,76px);line-height:1;font-weight:700;color:var(--gold)}.stats span{display:block;margin-top:10px;color:var(--soft)}
+.honest{margin-top:40px;max-width:none;padding:22px 26px;border-radius:20px;background:#ffffff10}
+@media(max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}}
+</style>
+<section id="numbers"><div class="in"><h2>Real frames don't wear make-up here</h2><p class="lead">Martini shows the frames your card truly draws and the frames you see with generation, side by side. Measured in real play, not in a menu.</p>
+<ul class="stats"><li><b>124</b><span>fps shown on screen, 108–124 with 4x generation, RTX 5060 8 GB, city, 1440p, DLSS 5 at 50%</span></li><li><b>27–30</b><span>real fps your card truly draws: 30 calm streets, 27–29 busy ones</span></li><li><b>40</b><span>fps on a 6 GB card in city driving, no DLSS, no DLSS 5, no frame generation</span></li><li><b>600 MB</b><span>of pictures nobody looks at, freed from your card so the street stays</span></li></ul><p class="honest">6 GB glass: <b>40 fps in city driving — no DLSS, no DLSS 5, no frame generation.</b></p>
+<p class="honest">Honest corner: it is not a locked 30 everywhere. Turn fast through a crowded street and an 8 GB card still breathes hard. Where we have no number, we say so: 4 GB and 12 GB cards are waiting for yours.</p></div></section>
 
-<h2>Versions</h2>
-<table>
-<tr><th>Version</th><th>Focus</th></tr>
-<tr><td>1.0</td><td>Frame guard, DLSS leads, FG memory, card reserve</td></tr>
-<tr><td>2.0</td><td>Community fixes, glass, dark, cleaner colours</td></tr>
-<tr><td>3.0 – 3.9</td><td>Settings layout, mods list, continued fixes</td></tr>
-<tr><td>4.0 – 4.9</td><td>Calmer launcher, polish and stability</td></tr>
-<tr><td>5.0 / 5.5 / 5.6</td><td>Performance tuning and refinements</td></tr>
-<tr><td>6.0 / 6.1 / 6.5</td><td>Interface and compatibility improvements</td></tr>
-<tr><td>7.0 / 7.5</td><td>Smoother frame pacing</td></tr>
-<tr><td>8.0 / 8.5</td><td>Broader hardware support, AMD/Intel experimental</td></tr>
-<tr><td>9.0 / 9.5</td><td>Final polish before the big pour</td></tr>
-<tr><td>10.0</td><td>The definitive Martini</td></tr>
-</table>
-<p>Release notes for every version are on the <a href="https://github.com/Dada-0007/martini/releases">GitHub releases page</a>.</p>
+<style>
+#tv{position:relative;margin-top:36px;aspect-ratio:16/9;border-radius:28px;overflow:hidden;background:linear-gradient(#1a0b2e00 30%,#1a0b2ee6),url(sky.webp) 50% 62%/cover;box-shadow:0 0 0 10px #0d0518,0 40px 120px #ff6a2b40;display:flex;flex-direction:column;justify-content:flex-end;padding:4%}
+#tv .top{position:absolute;inset:5% 4% auto;display:flex;justify-content:space-between;align-items:center;font-size:clamp(14px,1.8vw,22px)}#tv .top img{height:clamp(30px,5vw,64px)}
+#row{display:flex;align-items:flex-end;gap:1.4%;height:27%;padding:6px}#row button{flex:none;width:11%;aspect-ratio:1;border:0;border-radius:22%;display:grid;place-items:center;font-weight:700;font-size:clamp(13px,2.1vw,28px);cursor:pointer;color:#fff;box-shadow:inset 0 0 0 1px #ffffff52;transition:width .35s cubic-bezier(.16,1,.3,1)}#row [aria-pressed=true]{width:17%;box-shadow:0 0 0 4px #fff}
+#tv h3{font-size:clamp(20px,4vw,50px);font-weight:700;margin-top:1.4%}#tv p{font-size:clamp(13px,1.5vw,18px)}
+.keys{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px 26px;color:var(--soft)}.keys b{color:var(--gold);font-weight:600}
+@media(max-width:600px){#tv{aspect-ratio:4/3;border-radius:20px;box-shadow:0 0 0 6px #0d0518}#row button{width:15%}#row [aria-pressed=true]{width:23%}#row button:nth-child(n+6){display:none}}
+</style>
+<section id="screen"><div class="in"><h2>The sofa screen</h2><p class="lead">All your games in one row, read with a PlayStation, Xbox or GameSir controller. Press a tile, or use the arrow keys.</p>
+<div id="tv" tabindex="0" role="group" aria-label="Full screen demo"><div class="top"><img src="logo.webp" alt=""><span id="clock"></span></div><div id="row"></div><h3 id="tname"></h3><p id="tnote"></p></div>
+<div class="keys"><span><b>PlayStation</b> ✕ ○</span><span><b>Xbox</b> A B</span><span><b>GameSir</b> A B</span><span>Demo, with made-up game names</span></div></div></section>
 
-<h2>Note</h2>
-<p>No game files are included — bring your own legally owned copy. This is an unofficial community project, licensed under GPL-3.0.</p>
-<footer>Martini · <a href="https://github.com/Dada-0007/martini">github.com/Dada-0007/martini</a> · With gratitude to VODKA, we pour Martini.</footer>
-</main>
-</body>
-</html>
+<style>
+#menu{background:var(--plum)}.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px);align-items:center;margin-top:clamp(40px,6vw,72px)}.duo img{border-radius:22px;box-shadow:0 30px 80px #0006}
+.duo h3{font-size:clamp(24px,2.8vw,34px);font-weight:700}.duo ul{margin:18px 0 0;padding:0;list-style:none}.duo li{padding:12px 0;border-top:1px solid #ffffff26;color:var(--soft)}.duo li b{color:#fff;font-weight:600}
+@media(max-width:820px){.duo{grid-template-columns:minmax(0,1fr)}.duo.flip img{order:-1}}
+</style>
+<section id="menu"><div class="in"><h2>Everything has a button. Every button has a reason.</h2>
+<div class="duo"><img src="buttons.webp" alt="Martini's round Home buttons and the four card glasses" width="1060" height="290" loading="lazy"><div><h3>Play</h3><ul id="f1"></ul></div></div>
+<div class="duo flip"><div><h3>Picture</h3><ul id="f2"></ul></div><img src="picture.webp" alt="Picture features: DLSS 5 that stays, steady or quick, memory that lets go" width="1400" height="620" loading="lazy"></div>
+<div class="duo"><img src="performance.webp" alt="Martini's Performance page with the VRAM gauge and switches" width="1360" height="860" loading="lazy"><div><h3>Care</h3><ul id="f3"></ul></div></div>
+<p class="lead" style="margin-top:48px">Every button, explained: <a href="https://github.com/Dada-0007/martini/blob/main/FEATURES.md">the full list</a>.</p></div></section>
+
+<style>
+#crew{background:var(--deep)}.mods{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.mods li{padding:26px;border-radius:22px;background:linear-gradient(160deg,#3a1558,#24102f);box-shadow:inset 0 0 0 1px #ffffff1f}.mods b{display:block;font-size:24px;line-height:1.2;margin-bottom:8px}.mods li:nth-child(-n+2) b{color:var(--gold)}
+@media(max-width:900px){.mods{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.mods{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="crew"><div class="in"><h2>The Crew: our own mods</h2><p class="lead">Tuned by eye, night after night, until nobody could say "that looks modded". Each one has its own switch. Turn it off and its tuning is still there when you come back.</p>
+<ul class="mods" id="mods"></ul><p class="small">Download them as <a href="https://github.com/Dada-0007/martini/releases/download/v6.2.1/Crew-Mods-6.2.1.zip">Crew-Mods-6.2.1.zip</a> next to Martini. Mods by other authors come from their own pages: Martini gives each a clear name and a switch.</p></div></section>
+
+<style>
+#bar{background:var(--night)}.posters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}.posters img{border-radius:20px;box-shadow:0 24px 60px #0007}
+@media(max-width:700px){.posters{grid-template-columns:repeat(2,minmax(0,1fr))}.posters img:last-child{display:none}}
+</style>
+<section id="bar"><div class="in"><h2>From the bar</h2><div class="posters"><img src="p-bar.webp" alt="Poster: The bar is open" width="640" height="800" loading="lazy"><img src="p-real.webp" alt="Poster: Real frames don't lie" width="640" height="800" loading="lazy"><img src="p-old.webp" alt="Poster: Old GPU? Pull up." width="640" height="800" loading="lazy"></div></div></section>
+
+<style>
+#pour{background:var(--plum)}.steps{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;counter-reset:s}.steps li{padding-top:18px;border-top:4px solid var(--sun)}.steps p{margin-top:8px;font-size:16px}
+.need{margin-top:44px;display:flex;flex-wrap:wrap;gap:12px 40px;color:var(--soft)}.need b{color:#fff;font-weight:600}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="pour"><div class="in"><h2>How to pour it</h2><ol class="steps" id="steps"></ol>
+<div class="need"><span><b>Windows</b> 10, 11</span><span><b>Card</b> NVIDIA RTX</span><span><b>Processor</b> AVX2</span><span><b>Memory</b> 16 GB</span><span><b>Space</b> 8 GB, SSD</span></div>
+<div class="cta"><a class="btn main" href="https://github.com/Dada-0007/martini/releases/download/v6.2.1/Martini-6.2.1-win64.zip">Download 6.2.1</a><a class="btn" href="https://github.com/Dada-0007/martini/blob/main/INSTALL.md">Full install guide</a></div></div></section>
+
+<style>
+#ask{background:var(--night)}#ask .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:32px clamp(28px,6vw,90px)}details{border-top:1px solid #ffffff33}details:last-child{border-bottom:1px solid #ffffff33}summary{padding:19px 0;font-weight:600;font-size:19px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px}summary::after{content:"+";color:var(--gold);font-size:26px;line-height:1}details[open] summary::after{content:"–"}details p{padding-bottom:22px}
+@media(max-width:820px){#ask .in{grid-template-columns:minmax(0,1fr)}}
+footer{padding-block:64px;background:var(--deep);font-size:15px}footer .in{display:grid;gap:18px}footer img{width:170px;cursor:pointer}footer p{font-size:15px;max-width:90ch}#egg{color:var(--gold)}
+</style>
+<section id="ask"><div class="in"><h2>Questions at the bar</h2><div id="faq"></div></div></section>
+<footer><div class="in"><img src="logo.webp" alt="Martini by Dada OO Seven" id="olive"><p style="font-size:20px;color:#fff">With gratitude to VODKA, we pour Martini.</p>
+<p>Developed on VODKA 0.9.2, its last release, by skuza and its contributors. larp is where it began. Every mod author is credited by name inside Martini.</p>
+<p>Martini is free software under the GPL-3.0-or-later. It is a fan project: not made by, connected to or approved by the game's developer or publisher. It holds no game files: you need your own copy. All names belong to their owners.</p>
+<p><b>Built stone by stone. It runs in the family.</b> — Dada OO Seven <span id="egg" aria-live="polite"></span></p><p><a href="https://github.com/Dada-0007/martini">GitHub</a> · <a href="https://github.com/Dada-0007/martini/releases/tag/v6.2.1">Release 6.2.1</a></p></div></footer>
+<script>
+{
+const $=s=>document.querySelector(s),T=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))
+const glasses=[
+['4 GB','Shot','The lightest pour: 1080p, light textures, no made frames, a shorter view. Experimental: nobody has played it on a 4 GB card for us yet.',['1080p','DLSS Performance','Off','Experimental']],
+['6 GB','House','1080p, lighter textures and fewer cars, real frames first. 40 fps in city driving — no DLSS, no DLSS 5, no frame generation.',['1080p','No DLSS','No frame generation','40 fps city driving']],
+['8 GB','Martini','The one it is made on: 1440p, DLSS 5 at 50%, 4x made frames on RTX 50. 108–124 shown, 30 real calm, 27–29 busy.',['1440p','DLSS 5 at 50%','4x on RTX 50','Tested: RTX 5060']],
+['12 GB +','Top shelf','Finer textures and a longer view. Written for you, waiting for your numbers.',['1440p','DLSS 5','4x on RTX 50','Waiting for your numbers']]]
+const labels=['Screen','Picture','Made frames','State']
+let g=2
+function glass(){$('#pick').innerHTML=glasses.map((x,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===g}">${x[0]} · ${x[1]}</button>`).join('');const x=glasses[g];$('#out').innerHTML=`<div><strong>${x[1]}</strong><p>${x[2]}</p></div><dl>${labels.map((l,i)=>`<dt>${l}</dt><dd>${x[3][i]}</dd>`).join('')}</dl>`}
+$('#pick').addEventListener('click',e=>{const b=e.target.closest('button');if(b){g=+b.dataset.i;glass();$('#pick').children[g].focus({preventScroll:true})}})
+const games=[['MR','Midnight Run','#ff6a2b','Last time: 30 real frames, 120 shown'],['RS','Rust & Salt','#2f7fd1','From Steam. It opens there.'],['OK','Old Kingdom','#7a3fd0','From Epic. It opens there.'],['F9','Flat 9','#1f9c86','From GOG. It opens there.'],['TD','Tin Drums','#d1386f','Added by you.'],['+','Add a game','#ffffff2e','Choose its program, and it sits here with the others.']]
+let at=0
+function tv(){$('#row').innerHTML=games.map((x,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===at}" aria-label="${T(x[1])}" style="background:${x[2]}">${x[0]}</button>`).join('');$('#tname').textContent=games[at][1];$('#tnote').textContent=games[at][3]}
+$('#row').addEventListener('click',e=>{const b=e.target.closest('button');if(b){at=+b.dataset.i;tv();$('#row').children[at].focus({preventScroll:true})}})
+$('#tv').addEventListener('keydown',e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(!d)return;e.preventDefault();at=Math.min(5,Math.max(0,at+d));tv();$('#row').children[at].focus({preventScroll:true})})
+const f1=[['One press to play.','It reads your last game, says what stands in the way, and fixes each thing with one button and an Undo.'],['On your phone.','Your PC plays, your phone shows it, with Sunshine and Moonlight. The steps are inside.'],['Spotify.','The song, with back, pause and next, right on Home.'],['Couch Play.','Two players, one screen, two controllers.'],['Way back.','One press returns to the engine you had before. Saves and settings stay.']]
+const f2=[['DLSS 5 that stays on.','The card fills up? It does not quietly switch itself off.'],['Steady or quick.','The smoothest picture, or a controller that answers about 0.03 s sooner.'],['Memory that lets go.','Pictures nobody looks at step aside, so the street stays on your card.'],['Steady markers.','Map markers hold still in made frames.'],['A calm opening.','The game rises gently out of the dark.']]
+const f3=[['Clear VRAM.','One press, or before every game. Spotify stays open.'],['Save copies.','Taken before a game when the save changed. The ten newest stay.'],['After a crash.','One button sets things safer, one turns off the mod that looks guilty.'],['Private report.','One ZIP with names and folders taken out. Nothing is sent by itself.'],['Trophies, a weekly challenge, three looks.','The olives in the glass.']]
+const li=a=>a.map(x=>`<li><b>${x[0]}</b> ${x[1]}</li>`).join('')
+const mods=[['Sexier Jason','His body, skin and hair, tuned to look like a man and not a statue of one.'],['Sexier Lucia','Her body, face and skin. Natural, no plastic.'],['People notice Jason','People near him turn and look. Bad for hiding, great for the ego.'],['Clothes for both','Saved outfits for the two of them.'],['Crash guard','Stops one known crash of frame generation.']]
+const steps=[['Download','Martini and SHA256SUMS.txt, from the Releases page only.'],['Unzip','Into a folder of its own, on an SSD. Open Martini.exe.'],['Point and press','Choose your own copy of the game, then System, Runtimes, Install recommended.'],['Pick your glass','Then Play. The first start prepares the graphics once: go make a drink.']]
+const faq=[['Is it really free?','Yes, and it stays free. It is open source under the GPL-3.0-or-later, and the full source is on GitHub.'],['Does it come with the game?','No. It holds no game files, code, art or saves. It runs a copy you supply.'],['Which cards work?','NVIDIA RTX for the new engine, RTX 50 for 4x made frames. AMD and Intel Arc play on the older engine inside Martini, untested by us.'],['Will it touch my saves?','It reads them where they are, and copies them before a game when they changed. The ten newest copies stay.'],['Where do I get the mods?','The Crew comes as its own ZIP beside Martini. Other mods come from their authors\' pages.'],['Is that download I was sent real?','Only the Releases page of the Martini repository is real. "Martini Pro Cracked Final" is not a cocktail, it is a virus.'],['How can I help?','Play it and tell me your card, your settings and your real frames. Small cards go to the front of the line.']]
+$('#f1').innerHTML=li(f1);$('#f2').innerHTML=li(f2);$('#f3').innerHTML=li(f3)
+$('#mods').innerHTML=mods.map(x=>`<li><b>${x[0]}</b><p>${x[1]}</p></li>`).join('')
+$('#steps').innerHTML=steps.map(x=>`<li><h3>${x[0]}</h3><p>${x[1]}</p></li>`).join('')
+$('#faq').innerHTML=faq.map((x,i)=>`<details${i?'':' open'}><summary>${x[0]}</summary><p>${x[1]}</p></details>`).join('')
+const tick=()=>{$('#clock').textContent=new Date().toLocaleTimeString('en',{hour:'numeric',minute:'2-digit'})}
+glass();tv();tick();setInterval(tick,20000)
+let n=0;$('#olive').addEventListener('click',()=>{if(++n===7){$('#egg').textContent='Shaken, not stirred, since 2560 BC. 𓋹'}})
+}
+</script></body></html>
