@@ -1,7 +1,5 @@
 <p align="center"><img src="assets/hero.png" alt="Martini by Dada OO Seven. Small card? Pull up a chair."></p>
 
-<p align="center"><b><font size="7">Martini 6.2.1</font></b></p>
-
 <p align="center">
   <a href="https://github.com/Dada-0007/martini/releases"><img src="https://img.shields.io/badge/Download-Martini%206.2.1-FF5500?style=for-the-badge" alt="Download Martini 6.2.1"></a>
   <img src="https://img.shields.io/badge/Price-Free%20forever-FF5500?style=for-the-badge" alt="Free forever">
