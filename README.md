@@ -1,184 +1,129 @@
-<div align="center">
+<p align="center"><img src="assets/hero.png" alt="Martini by Dada OO Seven. Small card? Pull up a chair."></p>
 
-<img src="assets/logo-main.webp" alt="Martini real logo" width="760">
+<p align="center"><b><font size="7">Martini 6.2.1</font></b></p>
 
-<img src="assets/github-avatar-500.png" alt="Martini emblem logo" width="180">
+<p align="center">
+  <a href="https://github.com/Dada-0007/martini/releases"><img src="https://img.shields.io/badge/Download-Martini%206.2.1-FF5500?style=for-the-badge" alt="Download Martini 6.2.1"></a>
+  <img src="https://img.shields.io/badge/Price-Free%20forever-FF5500?style=for-the-badge" alt="Free forever">
+  <img src="https://img.shields.io/badge/License-GPL--3.0-FF5500?style=for-the-badge" alt="GPL-3.0">
+  <a href="https://github.com/Dada-0007/martini/releases/latest"><img src="https://img.shields.io/github/v/release/Dada-0007/martini?style=for-the-badge&color=FF5500&label=Latest%20release" alt="Latest release"></a>
+</p>
 
-# 🍸 MARTINI
-
-### *With gratitude to VODKA, we pour Martini.*
-
-**A lighter, calmer build of VODKA — with a launcher anyone can use.**
-
-Miami neon. Dark glass. One orange button. One Play.
-
-[![Version](https://img.shields.io/badge/Martini-9.5-FF5500?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dada-0007/martini/releases/tag/v9.5)
-[![Licence](https://img.shields.io/badge/Licence-GPL--3.0-FF5500?style=for-the-badge)](https://www.gnu.org/licenses/gpl-3.0)
-[![Cards](https://img.shields.io/badge/NVIDIA%20%C2%B7%20AMD%20%C2%B7%20Intel-Experimental-FF5500?style=for-the-badge)](#-features)
-[![Languages](https://img.shields.io/badge/English%20%C2%B7%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-FF5500?style=for-the-badge)](#-features)
-[![Website](https://img.shields.io/badge/Website-Live-FF5500?style=for-the-badge&logo=githubpages&logoColor=white)](https://dada-0007.github.io/martini/)
-[![Releases](https://img.shields.io/github/v/release/Dada-0007/martini?style=for-the-badge&color=FF5500&label=Latest%20release)](https://github.com/Dada-0007/martini/releases)
-
-🌐 **Website:** https://dada-0007.github.io/martini/ &nbsp;·&nbsp; 📦 **Releases:** https://github.com/Dada-0007/martini/releases &nbsp;·&nbsp; 👤 **By Dada OO Seven** ([@Dada-0007](https://github.com/Dada-0007))
-
-</div>
+<p align="center"><b>30</b> real fps in calm streets · <b>27–29</b> in busy ones · <b>108–124</b> shown · <b>4–6</b> long frames a minute<br>
+<sub>Measured in the city at 1440p, DLSS 5 at 50%, 4x frame generation, RTX 5060 8 GB. Not a locked 30 everywhere.</sub></p>
 
 ---
 
-> [!IMPORTANT]
-> **Latest release: Martini 9.5.** Version **10.0 is still being polished and is not out yet** — it will be published when it is ready, not before.
+## The honest story
 
-## 🍸 What is Martini?
+I have an 8 GB card. To me, that is a **big** card. I saved for it. I say good night to it.
 
-Martini takes the translator that runs your game on PC and makes it **lighter, calmer and honest**: it knows your card, sets itself up, guards your frames and memory, and tells you the truth in numbers — real frames and generated frames, shown separately, never mixed.
+Then the internet told me 8 GB is "not enough".
 
-One plain file, one plain menu. No launcher maze, no shouting — just a lighter, calmer VODKA.
+So I took **VODKA** — its last release, **0.9.2** — and kept developing on it until my card stopped crying. That is Martini: built on VODKA 0.9.2, carried forward. It is made by one stubborn person, at hours when normal people sleep, for everyone who has ever turned the settings down and pretended it was an artistic choice.
 
-<div align="center">
-<img src="assets/logo-main.webp" alt="Martini main logo — orange coupe glass and wordmark by Dada OO Seven" width="720">
-</div>
+If you have a small card: this is for you, first.
+If you have a monster card: sit down, there is a glass for you too.
 
-> [!WARNING]
-> **No game files are included. Ever.** Martini ships no game data, no saves and no other people's mods. Bring your own legally owned copy.
+> **Price: free. Forever.** I am not waiting for anyone's money.
+> *(But if it is just sitting there, looking bored… I won't fight you.)*
 
-## ✨ Features
+---
 
-| | |
-|---|---|
-| 🎮 **Who is playing?** | Alone, same sofa, with a friend, online — one choice on Home |
-| 🛡️ **Alone Shield** | Story mode untouched: same frames, same mods, same saves |
-| 🧠 **Knows your card** | NVIDIA, AMD, Intel, laptops — DLSS / FSR / XeSS set up for you |
-| 💾 **6 GB memory mode** | VRAM Guardian, hidden-memory watch, gentle degradation instead of a crash |
-| 🏙️ **Speed in crowds** | Frame Guard, CPU profiles, Stutter Doctor in plain words |
-| 🔁 **Updates inside Martini** | Press Update, see what's new, it installs and reopens — settings stay |
-| 🧩 **Mods & saves, safe** | Conflict Radar, Save Vault, One-Click Vanilla |
-| 📸 **Share the moment** | Last-30-seconds clip, 9:16 ready to post, photo mode for two |
-| 🌙 **Dark glass look** | Miami neon, orange `#FF5500`, controller-first, English & Arabic |
-| 🧪 **AMD / Intel — Experimental** | Support beyond NVIDIA is experimental; expect rough edges |
-| 🍸 **Leonida Noir** | Neon poster styling: dark glass, bright neon, one olive |
+## Pick your glass
 
-## 📦 Versions
+One press. Martini reads your card, picks the settings, and tells you what to expect. Every normal graphics option is still there if you like turning knobs yourself.
 
-Every release starts with the slogan and details **Added / Fixed / Changed**.
+![Four glasses: 4, 6, 8 and 12 GB](assets/glasses.png)
 
-| Version | Name / focus | What's new |
-|---|---|---|
-| **9.5** | Last refinements | Profile import/export, plain-language settings, calmer defaults |
-| 9.0 | Final polish | Guided first-run setup, per-game profiles, Leonida Noir default |
-| 8.5 | Stability | Diagnostics, clearer AMD/Intel Experimental warnings |
-| 8.0 | Broader hardware | AMD/Intel Experimental path, hardware summary |
-| 7.5 | 7.x polish | Reset to calm defaults, mod list search |
-| 7.0 | Leonida Noir | Smoother frame pacing, poster styling |
-| 6.5 | Experimental improvements | AMD/Intel improvements, safer defaults |
-| 6.1 | Compatibility fixes | Small-display layout, shortcut fixes |
-| 6.0 | Interface refresh | Grouped plain menu, keyboard shortcuts |
-| 5.6 | Hotfix | Pacing preset and graph fixes |
-| 5.5 | Frame pacing | Frame-time graph, 60 Hz pacing preset |
-| 5.0 | Performance tuning | Calm / Balanced / Fast presets, frame-rate readout |
-| 4.9 | Final 4.x cleanup | Settings backup, leaner launcher |
-| 4.8 | Compatibility | More cards detected, DLSS fallback |
-| 4.7 | VRAM reserve | Per-card reserve presets, headroom indicator |
-| 4.6 | Stability | Crash recovery, safe-mode start |
-| 4.5 | Glass & colour | Dark glass theme, accent colour |
-| 4.4 | Frame Guard tuning | Target-rate control, gentler adjustments |
-| 4.3 | Mods list | One-click enable/disable, alphabetical mods |
-| 4.2 | Settings layout | Grouped settings, plain-word tooltips |
-| 4.1 | First-run polish | First-run checklist, clearer labels |
-| 4.0 | One Martini | Everything from 3.3–3.9 in one version, all off by default |
-| 3.9 | Quietly connected | Sync design (off), remote co-op helper, themes, update queue |
-| 3.8 | The experience | Controller Lab, accessibility, Clip Studio, Photo Vault |
-| 3.7 | Mods and saves, safe | Conflict Radar, Price Tag, Save Vault, One-Click Vanilla |
-| 3.6 | Speed in crowds | Thin/deferred, P+E profile, Stutter Doctor, Real vs Generated FPS |
-| 3.5 | Memory that fits 6 GB | Hidden-VRAM watch, one-switch 6 GB profile, VRAM Guardian |
-| 3.4 | Stability first | Reflex guard, Crash Rescue, kill switch, pre-flight checks |
-| 3.3 | Know your game | Session Journal, speed table per card, VRAM Diet |
-| 3.2 | Play together | Sofa, friend and online modes, challenges, evening card |
-| 3.1 | DLSS on the leads, everywhere | Sharper textures, self-setup per card, 6 GB set |
-| 3.0 | Settings & mods | Settings layout, mods list, continued fixes |
-| 2.0 | Glass & colour | Community fixes, glass, dark, cleaner colours |
-| 1.0 | The first pour | Frame guard, DLSS leads, FG memory, card reserve |
+| Your card | The glass | What to expect | Tested? |
+|---|---|---|---|
+| **4 GB** | Shot | 1080p output, light textures, no frame generation | 🧪 Experimental. Tell me how it goes |
+| **6 GB** | House | 1080p, lighter textures, steady city | 🧪 Experimental, NOT TESTED on a real 6 GB card yet |
+| **8 GB** | Martini | 1440p, DLSS 5 at 50%, 4x frame generation on RTX 50 | ✅ RTX 5060: up to 124 fps shown, 27 to 30 real |
+| **12 GB +** | Top shelf | Higher textures, longer view, Series X profile | 🧪 Written, waiting for your numbers |
 
-<details>
-<summary><b>🧾 Release notes format</b></summary>
+*Numbers here come from real play on a real PC. Where I have no number, I say so.*
 
-Every Martini release follows the same VODKA-style format:
+---
 
-1. *With gratitude to VODKA, we pour Martini.*
-2. **What's new** in that version
-3. **Added** — new things
-4. **Fixed** — things that were broken
-5. **Changed** — things that behave differently
-6. **Note** — legal and Experimental reminders
+## What is in the glass
+
+![Play: one press, Couch Play, on your phone, Spotify, full screen, online](assets/play.png)
+![Picture: DLSS 5 that stays, steady or quick, two moods, memory that lets go, steady markers, a calm opening](assets/picture.png)
+![Care: way back, save copies, after a crash, the Crew, private, trophies](assets/care.png)
+
+<details><summary><b>Read it as text</b></summary>
+
+### 🎮 Play
+- **One press to play.** Martini looks at your last game and tells you what is in the way, with a button to fix each thing, and an undo.
+- **Couch Play.** Two people, one screen, two controllers. A separate copy that has to be set up first.
+- **Online.** A server list for VI:MP, a separate program by its own authors.
+- **On your phone.** Your PC plays, your phone shows it. The steps are inside.
+- **Full screen mode.** Your games in one row with their covers, from the sofa, with a controller.
+- **Spotify.** See the song and move it from Home, and hear it in the car with a radio mod.
+
+### 🖼️ Picture
+- **DLSS 5 that stays on.** The card fills up? It does not quietly switch itself off.
+- **Quick or steady.** Steady frames, or a quicker controller. Your choice, one button.
+- **Steady markers.** Map markers hold still in generated frames.
+- **No black flash.** The game rises gently out of the dark when it opens.
+- **Two moods.** Performance for the city, Cinema for the story.
+
+### 🧠 Memory, the 8 GB survival kit
+- **Pictures nobody looks at step aside.** Menus and old scenes no longer push the street out of your card.
+- **Clear VRAM** in one press, or before every game.
+- **Your settings really arrive.** What you choose in Martini is what the engine does.
+- **Warnings in plain words,** not in hexadecimal.
+
+### 🕶️ The Crew
+Our own mods, tuned, each with its own switch. Turn one off and its tuning is still there when you come back.
+- **Sexier Jason**
+- **Sexier Lucia**
+
+### 🧰 Safety net
+- **Way back.** One press returns to the engine you had before.
+- **Save copies.** Taken before a game, when the save changed. The ten newest stay.
+- **After a crash.** One button sets things safer, and one turns off a mod that looks guilty.
+- **Report ZIP.** Names, folders and serial numbers are taken out. Nothing is sent by itself.
+
+### 🏆 And the olives
+Trophies, a challenge each week, four looks with their own glass, dark mode, a cleaner that never touches saves, and several languages.
 
 </details>
 
-## 🗺️ Roadmap
+---
 
-```mermaid
-flowchart LR
-    A["1.0<br/>First pour"] --> B["3.x<br/>Play together"] --> C["4.x<br/>One Martini"] --> D["5.x–6.x<br/>Performance & interface"] --> E["7.x–8.x<br/>Leonida Noir & hardware"] --> F["9.5<br/>Latest"] -.-> G["10.0<br/>Being polished"]
-    style F fill:#FF5500,color:#fff,stroke:#FF5500
-    style G fill:#222,color:#FF5500,stroke:#FF5500,stroke-dasharray:5 5
-```
+## Get started
 
-- [x] Frame Guard, DLSS leads, VRAM reserve
-- [x] One plain menu anyone can use
-- [x] Mods & saves, safe
-- [x] Leonida Noir look
-- [x] AMD / Intel Experimental path
-- [x] Website on GitHub Pages
-- [x] Releases through **9.5**
-- [ ] **10.0 — being polished; not published yet**
+1. Download `Martini-6.2.1-win64.zip` and `SHA256SUMS.txt` from the **same** release here.
+2. Unzip it into its own folder and open `Martini.exe`.
+3. Point it at **your own copy** of the game, then **System → Runtimes → Install recommended**.
+4. Press your glass, then **Play**. The first start prepares the graphics. Go make a drink.
 
-## 🌴 Leonida Noir
+📖 **[Install guide](INSTALL.md)** · **[Every button, explained](FEATURES.md)** · **[Mods guide](MODS.md)** · **[What is new](CHANGELOG.md)**
 
-<div align="center">
-<img src="assets/Leonida-Noir-Poster.jpg" alt="Leonida Noir poster — neon palms, orange sun and coupe glass" width="100%">
-</div>
-
-> *Neon-soaked night: pink and cyan signage glowing over palm silhouettes and a wet coastal boulevard, a coupe glass catching the light in the foreground. Vice-city glamour, poured calm — dark glass, bright neon, one olive.* 🍸
-
-Leonida Noir is Martini's signature look: Miami neon over dark glass, with orange `#FF5500` as the one accent that matters. One orange button. One Play.
-
-## 🎨 Assets
-
-| Asset | Use |
-|---|---|
-| [`assets/logo-main.webp`](assets/logo-main.webp) | Real logo / banner |
-| [`assets/logo-main.webp`](assets/logo-main.webp) | Main logo / wordmark |
-| [`assets/github-avatar-500.png`](assets/github-avatar-500.png) | Repo logo / avatar |
-| [`assets/Leonida-Noir-Poster.jpg`](assets/Leonida-Noir-Poster.jpg) | Leonida Noir poster |
-
-## 🙏 Credits
-
-| Who | For what |
-|---|---|
-| **Dada OO Seven** ([@Dada-0007](https://github.com/Dada-0007)) | Martini — design, launcher, releases, website and assets |
-| **VODKA** | The build Martini pours from — *with gratitude* |
-| **The community** | Fixes, testing and feedback across every version |
-
-## ⚖️ Legal
+**You need:** Windows 10 or 11 (64-bit), a processor with AVX2, and an NVIDIA RTX card. The new engine is NVIDIA RTX only. AMD (RX 6000 and newer) and Intel Arc play on the older engine inside Martini, and I have not been able to test them.
 
 > [!CAUTION]
-> Martini is an **unofficial community project**. It is not affiliated with, endorsed by, or connected to the makers of any game or translator it works alongside.
+> The only real downloads are in **this repository's Releases**. If somebody sends you "Martini Pro Cracked Final", that is not a cocktail, that is a virus.
 
-- **No game files are included** — no game data, no saves, no other people's mods. Bring your own legally owned copy.
-- **AMD / Intel support is Experimental** — expect rough edges; NVIDIA is the reference path.
-- Licensed under **GPL-3.0**.
-- Use at your own risk; keep backups of your saves (Save Vault helps).
+## What is not in here
+
+No game. No game files, code, art, music or saves. Martini is a program that runs a copy **you** supply. It is a fan project: not made by, connected to, or approved by the game's developer or publisher. All names belong to their owners.
+
+## Tell me how it runs
+
+Your card, your settings, your real fps. That is the best gift, better than coffee. Open an issue with the report ZIP. Small cards go to the front of the line.
 
 ---
 
-<div align="center">
+## With gratitude to VODKA, we pour Martini
 
-<img src="assets/github-avatar-500.png" alt="Martini emblem logo" width="96">
+- **VODKA 0.9.2** by **skuza** and its contributors: the last VODKA release, and the base Martini is developed on.
+- **larp**, where both began.
+- Every mod author, credited by name inside Martini.
 
-### 🍸 *With gratitude to VODKA, we pour Martini.*
+Free software under the **GPL-3.0-or-later**. The full source is here. Take it, mix your own, and pass the glass on.
 
-**MARTINI** · by **Dada OO Seven** · orange `#FF5500`
-
-[🌐 Website](https://dada-0007.github.io/martini/) · [📦 Releases](https://github.com/Dada-0007/martini/releases) · [👤 @Dada-0007](https://github.com/Dada-0007)
-
-<img src="assets/logo-main.webp" alt="Martini real logo" width="520">
-
-</div>
+<p align="center"><sub>Built stone by stone. It runs in the family.</sub></p>
