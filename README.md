@@ -14,7 +14,7 @@
 
 <h1 align="center">Small card?<br>Pull up a chair.</h1>
 
-<p align="center">Developed on <b>VODKA 0.9.2</b>, its last release,<br>shaken until 8 GB felt like plenty.</p>
+<p align="center">Half <b>VODKA</b>, half <b>Tequila</b>,<br>shaken until 8 GB felt like plenty.</p>
 
 <p align="center">
   <a href="https://github.com/Dada-0007/martini/releases/tag/v6.2.1"><img src="https://img.shields.io/badge/%E2%AC%87%20Download-6.2.1-FF5500?style=for-the-badge" alt="Download 6.2.1"></a>
@@ -34,7 +34,7 @@
 > I have an 8 GB card. To me, that is a **big** card. I saved for it.
 > Then the internet told me 8 GB is "not enough".
 >
-> So I took **VODKA 0.9.2** — the last release — and kept developing on it until my card stopped crying. That is Martini.
+> So I took the two best bottles on the shelf, **VODKA** and **Tequila**, and mixed them until my card stopped crying. That mix is Martini.
 >
 > **Small card? This is for you, first. Monster card? Sit down. There is a glass for you too.**
 
@@ -245,10 +245,13 @@ The Crew is ours, in the optional `Crew-Mods-6.2.1.zip`. Every other mod Martini
 
 <h2 align="center">With gratitude to VODKA, we pour Martini 🍸</h2>
 
-- **VODKA 0.9.2** by **skuza** and its contributors — the last VODKA release, and the base Martini is developed on.
+- **VODKA** by **skuza** and its contributors: the launcher and the base this grew from.
+- **Tequila** by **recompdev** and its contributors: the native engine at the heart of 6.2.
 - **larp**, where it all began.
 - Every mod author, credited by name inside Martini.
 
 Free software under **GPL-3.0-or-later**. Take it, mix your own, and pass the glass on. Martini is a fan project, not made by, connected to, or approved by the game's developer or publisher.
 
 <p align="center"><b>Built stone by stone. It runs in the family.</b><br><b>Martini by Dada OO Seven</b></p>
+
+successfully downloaded text file (SHA: dc3a050f9ae3e1f3d5b15c07308c1ecf6550d6fe)
