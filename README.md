@@ -37,7 +37,7 @@ One press. Martini reads your card, picks the settings, and tells you what to ex
 | Your card | The glass | What to expect | Tested? |
 |---|---|---|---|
 | **4 GB** | Shot | 1080p output, light textures, no frame generation | 🧪 Experimental. Tell me how it goes |
-| **6 GB** | House | 1080p, lighter textures, steady city | 🧪 Experimental, NOT TESTED on a real 6 GB card yet |
+| **6 GB** | House | 1080p, lighter textures, steady city | ✅ 40 fps in city driving — no DLSS, no DLSS 5, no frame generation |
 | **8 GB** | Martini | 1440p, DLSS 5 at 50%, 4x frame generation on RTX 50 | ✅ RTX 5060: up to 124 fps shown, 27 to 30 real |
 | **12 GB +** | Top shelf | Higher textures, longer view, Series X profile | 🧪 Written, waiting for your numbers |
 
