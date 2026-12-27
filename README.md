@@ -1,4 +1,4 @@
-<img src="assets/hero.png" width="100%" alt="Martini by Dada OO Seven. Small card? Pull up a chair.">
+<img src="assets/hero-anim.svg" width="100%" alt="Martini by Dada OO Seven. Small card? Pull up a chair.">
 
 <p align="center">
   <a href="#your-card"><b>Your card</b></a> ·
