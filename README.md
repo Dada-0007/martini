@@ -29,7 +29,7 @@
 
 <p align="center"><sub>Windows 10 or 11 · NVIDIA RTX · your own copy of the game</sub></p>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 > I have an 8 GB card. To me, that is a **big** card. I saved for it.
 > Then the internet told me 8 GB is "not enough".
@@ -40,7 +40,7 @@
 
 **Price: free. Forever.** Not waiting for anyone's money. If it made your card happy, the best gift is your numbers — your card, your settings, your real fps.
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 <a name="your-card"></a>
 
@@ -63,7 +63,7 @@
 
 <sub>The 8 GB glass, as measured. Numbers come from real play on a real PC. Where there is no number, it says so.</sub>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 <a name="numbers"></a>
 
@@ -78,7 +78,7 @@
 > [!NOTE]
 > **The honest corner.** Not a locked 30 everywhere — and we say so. Real frames and shown frames, both printed, always. If a number here was not measured, it is marked experimental, not dressed up.
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ## 🛋️ The sofa screen
 
@@ -86,7 +86,7 @@ Your games in one row with their covers, full screen, from the sofa, with a cont
 
 <sub>The pictures on the website show this screen as a demo with made-up game names. Yours will wear your own covers.</sub>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 <a name="features"></a>
 
@@ -138,7 +138,7 @@ Your games in one row with their covers, full screen, from the sofa, with a cont
 
 <sub>In the game: <kbd>F9</kbd> frames and card on screen · <kbd>F10</kbd> picture settings while you play · Pause menu → <b>Quit Game</b>.</sub>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 <a name="the-crew"></a>
 
@@ -156,7 +156,7 @@ Tuned by eye, night after night, until nobody could say "that looks modded". Eac
 
 <sub>The finer skin pictures are made from game files, so they are not in the download. What you get is the shape, the tuning and the switches. Every other mod Martini knows is credited in the <a href="MODS.md">mods guide</a> — get those from their authors.</sub>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ## 🍸 From the bar
 
@@ -166,7 +166,7 @@ Tuned by eye, night after night, until nobody could say "that looks modded". Eac
 
 <p align="center">The full posters, the sofa demo and every number live on the <b><a href="https://dada-0007.github.io/martini/">Martini website</a></b>.</p>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 <a name="install"></a>
 
@@ -200,7 +200,7 @@ Tuned by eye, night after night, until nobody could say "that looks modded". Eac
 > [!CAUTION]
 > The only real downloads are in **this repository's Releases**. If somebody sends you "Martini Pro Cracked Final", that is not a cocktail. That is a virus.
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 <a name="questions"></a>
 
@@ -241,7 +241,7 @@ The Crew is ours, in the optional `Crew-Mods-6.2.1.zip`. Every other mod Martini
 
 </details>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 <h2 align="center">With gratitude to VODKA, we pour Martini 🍸</h2>
 
