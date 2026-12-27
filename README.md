@@ -1,21 +1,33 @@
 <img src="assets/hero.png" width="100%" alt="Martini by Dada OO Seven. Small card? Pull up a chair.">
 
-<h1 align="center">Small card? Pull up a chair.</h1>
+<p align="center">
+  <a href="#your-card"><b>Your card</b></a> ·
+  <a href="#numbers"><b>Numbers</b></a> ·
+  <a href="#features"><b>Features</b></a> ·
+  <a href="#the-crew"><b>The Crew</b></a> ·
+  <a href="#install"><b>Install</b></a> ·
+  <a href="#questions"><b>Questions</b></a> ·
+  <a href="https://dada-0007.github.io/martini/"><b>Website</b></a>
+</p>
 
-<p align="center"><b>Martini 6.2.1</b> — a free launcher and engine, developed on <b>VODKA 0.9.2</b>,<br>its last release, carried forward for the cards everyone else gave up on.</p>
+<p align="center"><sub><b>MARTINI 6.2.1 · FREE · OPEN SOURCE</b></sub></p>
+
+<h1 align="center">Small card?<br>Pull up a chair.</h1>
+
+<p align="center">Developed on <b>VODKA 0.9.2</b>, its last release,<br>shaken until 8 GB felt like plenty.</p>
 
 <p align="center">
-  <a href="https://github.com/Dada-0007/martini/releases"><img src="https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD-Martini%206.2.1-FF5500?style=for-the-badge" alt="Download Martini 6.2.1"></a>
+  <a href="https://github.com/Dada-0007/martini/releases/tag/v6.2.1"><img src="https://img.shields.io/badge/%E2%AC%87%20Download-6.2.1-FF5500?style=for-the-badge" alt="Download 6.2.1"></a>
+  <a href="#your-card"><img src="https://img.shields.io/badge/What%20will%20my%20card%20do%3F-See%20your%20glass-3B1D5E?style=for-the-badge" alt="What will my card do?"></a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Price-Free%20forever-FF5500?style=for-the-badge" alt="Free forever">
   <img src="https://img.shields.io/badge/License-GPL--3.0-FF5500?style=for-the-badge" alt="GPL-3.0">
   <a href="https://github.com/Dada-0007/martini/releases/latest"><img src="https://img.shields.io/github/v/release/Dada-0007/martini?style=for-the-badge&color=FF5500&label=Latest%20release" alt="Latest release"></a>
 </p>
 
-| **30** | **27–29** | **108–124** | **4–6** |
-|:---:|:---:|:---:|:---:|
-| real fps, calm streets | real fps, busy streets | fps shown on screen | long frames a minute |
-
-<p align="center"><sub>Measured in the city at <b>1440p · DLSS 5 at 50% · 4x frame generation · RTX 5060 8 GB</b>. Real frames and shown frames, both printed. Not a locked 30 everywhere — and we say so.</sub></p>
+<p align="center"><sub>Windows 10 or 11 · NVIDIA RTX · your own copy of the game</sub></p>
 
 ---
 
@@ -26,9 +38,11 @@
 >
 > **Small card? This is for you, first. Monster card? Sit down. There is a glass for you too.**
 
-**Price: free. Forever.** Not waiting for anyone's money.
+**Price: free. Forever.** Not waiting for anyone's money. If it made your card happy, the best gift is your numbers — your card, your settings, your real fps.
 
 ---
+
+<a name="your-card"></a>
 
 ## 🥃 Pick your glass
 
@@ -43,11 +57,42 @@
 | **8 GB** | 🍸 Martini | 1440p, DLSS 5 at 50%, 4x frame generation on RTX 50 | ✅ RTX 5060: **27–30 real**, up to **124 shown** |
 | **12 GB +** | 🍾 Top shelf | Higher textures, longer view, Series X profile | 🧪 Written, waiting for your numbers |
 
-<sub>Numbers come from real play on a real PC. Where there is no number, it says so.</sub>
+| Screen | Picture | Made frames | State |
+|:---:|:---:|:---:|:---:|
+| **1440p** | **DLSS 5 at 50%** | **4x on RTX 50** | **Tested: RTX 5060** |
+
+<sub>The 8 GB glass, as measured. Numbers come from real play on a real PC. Where there is no number, it says so.</sub>
 
 ---
 
-## 🎮 Play
+<a name="numbers"></a>
+
+## 📊 Real frames don't wear make-up here
+
+| **124** | **27–30** | **40** | **600 MB** |
+|:---:|:---:|:---:|:---:|
+| frames shown on screen, up to | real frames underneath | fps on a 6 GB card, city driving, no DLSS, no frame generation | of pictures nobody looks at, freed from the card |
+
+<p align="center"><sub>Measured in the city at <b>1440p · DLSS 5 at 50% · 4x frame generation · RTX 5060 8 GB</b>: <b>30</b> real fps in calm streets, <b>27–29</b> in busy ones, <b>108–124</b> shown, <b>4–6</b> long frames a minute.</sub></p>
+
+> [!NOTE]
+> **The honest corner.** Not a locked 30 everywhere — and we say so. Real frames and shown frames, both printed, always. If a number here was not measured, it is marked experimental, not dressed up.
+
+---
+
+## 🛋️ The sofa screen
+
+Your games in one row with their covers, full screen, from the sofa, with a controller — a live clock, the game you picked big and clear, its performance line under it, and an **Add a game** tile waiting for the next one. PlayStation, Xbox and GameSir pads all speak here. Press <kbd>F11</kbd> and the PC becomes the TV.
+
+<sub>The pictures on the website show this screen as a demo with made-up game names. Yours will wear your own covers.</sub>
+
+---
+
+<a name="features"></a>
+
+## 🎛️ Everything has a button. Every button has a reason.
+
+### 🎮 Play
 
 <img src="assets/play.png" width="100%" alt="Play: one press, Couch Play, on your phone, Spotify, full screen, online">
 
@@ -60,9 +105,7 @@
 | **Spotify** | See the song, move it from Home, hear it in the car. |
 | **Online** | A server list for VI:MP, a separate program by its own authors. |
 
----
-
-## 🖼️ Picture
+### 🖼️ Picture
 
 <img src="assets/picture.png" width="100%" alt="Picture: DLSS 5 that stays, steady or quick, two moods, steady markers, a calm opening">
 
@@ -74,16 +117,14 @@
 | **No black flash** | The game rises gently out of the dark when it opens. |
 | **Two moods** | **Performance** for the city. **Cinema** for the story. |
 
-### 🧠 The 8 GB survival kit
+**🧠 The 8 GB survival kit**
 
-- **Pictures nobody looks at step aside** — menus and old scenes stop pushing the street out of your card.
+- **Pictures nobody looks at step aside** — menus and old scenes stop pushing the street out of your card. That is the 600 MB above.
 - **Clear VRAM** in one press, or before every game by itself.
 - **Your settings really arrive** — what you choose in Martini is what the engine does.
 - **Warnings in plain words**, not in hexadecimal.
 
----
-
-## 🧰 Care
+### 🧰 Care
 
 <img src="assets/care.png" width="100%" alt="Care: way back, save copies, after a crash, the Crew, private, trophies">
 
@@ -93,23 +134,57 @@
 | **Save copies** | Taken before a game, only when the save changed. The ten newest stay. |
 | **After a crash** | One button sets things safer. One turns off the mod that looks guilty. |
 | **Report ZIP** | Names, folders and serial numbers taken out. Nothing is sent by itself. |
-| **The Crew** | Our own mods, tuned, each with its own switch: **Sexier Jason**, **Sexier Lucia**. |
 | **And the olives** | Trophies, a challenge each week, four looks, dark mode, a cleaner that never touches saves. |
 
 <sub>In the game: <kbd>F9</kbd> frames and card on screen · <kbd>F10</kbd> picture settings while you play · Pause menu → <b>Quit Game</b>.</sub>
 
 ---
 
-## ⬇️ Get started
+<a name="the-crew"></a>
+
+## 🕶️ The Crew: our own mods
+
+Tuned by eye, night after night, until nobody could say "that looks modded". Each with its own switch, in the optional `Crew-Mods-6.2.1.zip` on the [release page](https://github.com/Dada-0007/martini/releases/tag/v6.2.1).
+
+| Mod | What it does |
+|---|---|
+| 🕶️ **Sexier Jason** | His body, skin and hair, tuned to look like a man and not like a statue of one |
+| 💄 **Sexier Lucia** | Her body, face and skin, natural, no plastic |
+| 👀 **People notice Jason** | People near him turn and look. Bad for hiding, great for the ego |
+| 👕 **Clothes for both** | Saves outfits for the two of them |
+| 🛡️ **Crash guard** | Stops one known crash of frame generation |
+
+<sub>The finer skin pictures are made from game files, so they are not in the download. What you get is the shape, the tuning and the switches. Every other mod Martini knows is credited in the <a href="MODS.md">mods guide</a> — get those from their authors.</sub>
+
+---
+
+## 🍸 From the bar
+
+| <img src="assets/play.png" width="100%" alt="The bar is open"> | <img src="assets/picture.png" width="100%" alt="Real frames don't lie"> | <img src="assets/care.png" width="100%" alt="Old GPU? Pull up"> |
+|:---:|:---:|:---:|
+| **The bar is open** | **Real frames don't lie** | **Old GPU? Pull up** |
+
+<p align="center">The full posters, the sofa demo and every number live on the <b><a href="https://dada-0007.github.io/martini/">Martini website</a></b>.</p>
+
+---
+
+<a name="install"></a>
+
+## ⬇️ How to pour it
 
 | Step | |
 |:---:|---|
-| **1** | Download `Martini-6.2.1-win64.zip` and `SHA256SUMS.txt` from the **same** release here. |
-| **2** | Unzip into its own folder. Open `Martini.exe`. |
-| **3** | Point it at **your own copy** of the game, then **System → Runtimes → Install recommended**. |
-| **4** | Press your glass. Press **Play**. The first start prepares the graphics — go make a drink. |
+| **1 · Download** | `Martini-6.2.1-win64.zip` and `SHA256SUMS.txt` from the [6.2.1 release](https://github.com/Dada-0007/martini/releases/tag/v6.2.1). |
+| **2 · Unzip** | Into its own folder. Open `Martini.exe`. |
+| **3 · Point and press** | Point it at **your own copy** of the game, then **System → Runtimes → Install recommended**. |
+| **4 · Pick your glass** | Press your glass. Press **Play**. The first start prepares the graphics — go make a drink. |
 
-<p align="center">📖 <b><a href="INSTALL.md">Install guide</a></b> · <b><a href="FEATURES.md">Every button, explained</a></b> · <b><a href="MODS.md">Mods guide</a></b> · <b><a href="CHANGELOG.md">What is new</a></b></p>
+<p align="center">
+  <a href="https://github.com/Dada-0007/martini/releases/tag/v6.2.1"><img src="https://img.shields.io/badge/%E2%AC%87%20Download-6.2.1-FF5500?style=for-the-badge" alt="Download 6.2.1"></a>
+  <a href="INSTALL.md"><img src="https://img.shields.io/badge/Full%20install-guide-3B1D5E?style=for-the-badge" alt="Full install guide"></a>
+</p>
+
+<p align="center">📖 <b><a href="INSTALL.md">Install guide</a></b> · <b><a href="FEATURES.md">Every button, explained</a></b> · <b><a href="MODS.md">Mods guide</a></b> · <b><a href="CHANGELOG.md">What is new</a></b> · <b><a href="https://dada-0007.github.io/martini/">Website</a></b></p>
 
 | You need | |
 |---|---|
@@ -117,6 +192,7 @@
 | **Processor** | AVX2 — Intel 4th generation, AMD Ryzen, or newer |
 | **Card** | NVIDIA RTX for the new engine · RTX 50 for 4x frame generation |
 | **Memory** | 16 GB or more is the comfortable place |
+| **Space** | 8 GB free on an SSD |
 | **The game** | Your own copy. Martini does not include it and cannot get it for you |
 
 <sub>AMD (RX 6000 and newer) and Intel Arc play on the older engine inside Martini. 🧪 Experimental — not tested yet.</sub>
@@ -126,13 +202,44 @@
 
 ---
 
-## 🚫 What is not in here
+<a name="questions"></a>
 
-**No game. No game files, code, art, music or saves.** Martini runs a copy **you** supply. It is a fan project: not made by, connected to, or approved by the game's developer or publisher. All names belong to their owners.
+## 💬 Questions at the bar
 
-## 💬 Tell me how it runs
+<details open>
+<summary><b>Is it really free?</b></summary>
 
-Your card. Your settings. Your **real** fps. That is the best gift — better than coffee. Open an issue with the report ZIP. **Small cards go to the front of the line.**
+Yes. Free forever, open source, GPL-3.0. Not waiting for anyone's money. If it made your card happy, send your numbers — small cards go to the front of the line.
+
+</details>
+
+<details>
+<summary><b>What will my card do?</b></summary>
+
+Pick your glass above: 4 GB Shot and 12 GB + Top shelf are experimental, 6 GB House does 40 fps in city driving with no DLSS and no frame generation, and the 8 GB Martini glass is measured on an RTX 5060 — 27–30 real frames, up to 124 shown at 1440p.
+
+</details>
+
+<details>
+<summary><b>Does it include the game?</b></summary>
+
+No. No game, no game files, code, art, music or saves. Martini runs a copy **you** supply. It is a fan project: not made by, connected to, or approved by the game's developer or publisher. All names belong to their owners.
+
+</details>
+
+<details>
+<summary><b>It crashed. Now what?</b></summary>
+
+Open Martini. One button sets things safer, one turns off the mod that looks guilty, and **Way back** returns to the engine you had before — saves and settings stay. Still stuck? Open an issue with the report ZIP; names, folders and serial numbers are already taken out.
+
+</details>
+
+<details>
+<summary><b>Where do the mods come from?</b></summary>
+
+The Crew is ours, in the optional `Crew-Mods-6.2.1.zip`. Every other mod Martini knows stays with its author — the [mods guide](MODS.md) credits each one; get it from their page, their thanks.
+
+</details>
 
 ---
 
@@ -142,6 +249,6 @@ Your card. Your settings. Your **real** fps. That is the best gift — better th
 - **larp**, where it all began.
 - Every mod author, credited by name inside Martini.
 
-Free software under **GPL-3.0-or-later**. Take it, mix your own, and pass the glass on.
+Free software under **GPL-3.0-or-later**. Take it, mix your own, and pass the glass on. Martini is a fan project, not made by, connected to, or approved by the game's developer or publisher.
 
-<p align="center"><b>Martini by Dada OO Seven</b><br><b>Built stone by stone. It runs in the family.</b></p>
+<p align="center"><b>Built stone by stone. It runs in the family.</b><br><b>Martini by Dada OO Seven</b></p>
