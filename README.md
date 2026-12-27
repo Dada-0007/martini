@@ -7,6 +7,7 @@
   <a href="#the-crew"><b>The Crew</b></a> ·
   <a href="#install"><b>Install</b></a> ·
   <a href="#questions"><b>Questions</b></a> ·
+  <a href="BENCHMARKS.md"><b>Benchmarks</b></a> ·
   <a href="https://dada-0007.github.io/martini/"><b>Website</b></a>
 </p>
 
@@ -17,7 +18,7 @@
 <p align="center">Half <b>VODKA</b>, half <b>Tequila</b>,<br>shaken until 8 GB felt like plenty.</p>
 
 <p align="center">
-  <a href="https://github.com/Dada-0007/martini/releases/tag/v6.2.1"><img src="https://img.shields.io/badge/%E2%AC%87%20Download-6.2.1-FF5500?style=for-the-badge" alt="Download 6.2.1"></a>
+  <a href="https://github.com/Dada-0007/martini/releases/tag/v7.6.0"><img src="https://img.shields.io/badge/%E2%AC%87%20Download-6.2.1-FF5500?style=for-the-badge" alt="Download 6.2.1"></a>
   <a href="#your-card"><img src="https://img.shields.io/badge/What%20will%20my%20card%20do%3F-See%20your%20glass-3B1D5E?style=for-the-badge" alt="What will my card do?"></a>
 </p>
 
@@ -144,7 +145,7 @@ Your games in one row with their covers, full screen, from the sofa, with a cont
 
 ## 🕶️ The Crew: our own mods
 
-Tuned by eye, night after night, until nobody could say "that looks modded". Each with its own switch, in the optional `Crew-Mods-6.2.1.zip` on the [release page](https://github.com/Dada-0007/martini/releases/tag/v6.2.1).
+Tuned by eye, night after night, until nobody could say "that looks modded". Each with its own switch, in the optional `Crew-Mods-6.2.1.zip` on the [release page](https://github.com/Dada-0007/martini/releases/tag/v7.6.0).
 
 | Mod | What it does |
 |---|---|
@@ -174,13 +175,13 @@ Tuned by eye, night after night, until nobody could say "that looks modded". Eac
 
 | Step | |
 |:---:|---|
-| **1 · Download** | `Martini-6.2.1-win64.zip` and `SHA256SUMS.txt` from the [6.2.1 release](https://github.com/Dada-0007/martini/releases/tag/v6.2.1). |
+| **1 · Download** | `Martini-7.6.0-win64.zip` and `SHA256SUMS.txt` from the [6.2.1 release](https://github.com/Dada-0007/martini/releases/tag/v7.6.0). |
 | **2 · Unzip** | Into its own folder. Open `Martini.exe`. |
 | **3 · Point and press** | Point it at **your own copy** of the game, then **System → Runtimes → Install recommended**. |
 | **4 · Pick your glass** | Press your glass. Press **Play**. The first start prepares the graphics — go make a drink. |
 
 <p align="center">
-  <a href="https://github.com/Dada-0007/martini/releases/tag/v6.2.1"><img src="https://img.shields.io/badge/%E2%AC%87%20Download-6.2.1-FF5500?style=for-the-badge" alt="Download 6.2.1"></a>
+  <a href="https://github.com/Dada-0007/martini/releases/tag/v7.6.0"><img src="https://img.shields.io/badge/%E2%AC%87%20Download-6.2.1-FF5500?style=for-the-badge" alt="Download 6.2.1"></a>
   <a href="INSTALL.md"><img src="https://img.shields.io/badge/Full%20install-guide-3B1D5E?style=for-the-badge" alt="Full install guide"></a>
 </p>
 
