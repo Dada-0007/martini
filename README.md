@@ -144,4 +144,4 @@ Your card. Your settings. Your **real** fps. That is the best gift — better th
 
 Free software under **GPL-3.0-or-later**. Take it, mix your own, and pass the glass on.
 
-<p align="center"><b>Martini by Dada OO Seven</b><br><sub>Built stone by stone. It runs in the family.</sub></p>
+<p align="center"><b>Martini by Dada OO Seven</b><br><b>Built stone by stone. It runs in the family.</b></p>
