@@ -15,10 +15,10 @@
 
 ## Install it
 
-1. **Download** `Martini-6.2.1-win64.zip` and `SHA256SUMS.txt` from this repository's **Releases**. Nowhere else.
+1. **Download** `Martini-8.0.0-win64.zip` and `SHA256SUMS.txt` from this repository's **Releases**. Nowhere else.
 2. **Check it** (a good habit). Open PowerShell beside the file:
    ```powershell
-   Get-FileHash .\Martini-6.2.1-win64.zip -Algorithm SHA256
+   Get-FileHash .\Martini-8.0.0-win64.zip -Algorithm SHA256
    ```
    The long number has to match the one in `SHA256SUMS.txt`.
 3. **Unzip it** into a new, empty folder with a short name, such as `D:\Martini`. Not in the game's folder, and not over an older copy.
@@ -34,7 +34,7 @@
 ## Add the Crew (Sexier Jason, Sexier Lucia)
 
 1. Close the game.
-2. Unzip `Crew-Mods-6.2.1.zip` into the `mods` folder beside `Martini.exe`. Make the folder if it is not there.
+2. Unzip `Crew-Mods-8.0.0.zip` into the `mods` folder beside `Martini.exe`. Make the folder if it is not there.
 3. They need **ViceHook**, the loader most mods use. Get it from its author's page.
 4. Open **Mods** in Martini and switch on the ones you want.
 
