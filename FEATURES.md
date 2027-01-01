@@ -13,11 +13,12 @@
 | **VRAM** | How full the card is |
 | **Alone** | Your normal game |
 | **Couch Play** | Two players, one screen, two controllers. It runs as a separate copy with its own save, which has to be set up first, and is not in this download |
-| **Online** | Servers for VI:MP |
 | **On the phone** | Your PC plays, your phone shows it. Uses Sunshine and Moonlight, both free. The four steps are on the page |
 | **Spotify** | The song that plays, with back, pause and next |
+| **The line at the top** | Your controller with its battery where Windows gives it, the clock, and the time in Leonida |
+| **Your story** | Chapter, mission and percent, read from your save |
 | **Full screen** | Your games in one row, for the sofa and a controller. `F11` |
-| **Arabic** | Turns an installed Arabic translation of the game on or off. The translation is not in this download |
+| **Arabic subtitles** | One switch. The translation is its author's and is downloaded from there, 35 MB, the first time |
 | **Your card** | Four glasses: 4, 6, 8 and 12 GB. One press sets everything, with Undo |
 | **Response** | **Steady frames** for the smoothest picture. **Quick controller** for an answer about 0.03 seconds sooner, with some frames fewer in busy streets |
 | **Way back** | Swaps to the engine you had before. Saves and settings stay |
@@ -28,18 +29,20 @@ Six groups: **Graphics, Display, Controls, Game, Launcher, Advanced**. The ones 
 
 | Setting | In plain words |
 |---|---|
+| **Better picture** | Eight switches, each on its own: sharper textures, sharper sun shadows, steady light, finer hair and beards, people in detail from further, soft tree shadows, clean colours, full reflections |
+| **Best for you** | The best choice for your card beside every setting, or all of them in one press, with Undo |
 | **Quality preset** | Max FPS, Performance, Balanced, Quality or your own mix |
-| **Console quality** | Which console's picture to follow: Series S is lighter, Series X and PS5 Pro are richer |
+| **Console quality** | Which console's picture to follow: Series S is lighter, Series X is richer, PS5 Pro and PS5 Pro RT are for 12 GB cards and more |
 | **DLSS preset** | Which DLSS model draws the picture |
 | **Upscaling mode** | Draws smaller and rebuilds it sharp. The biggest help for a small card |
 | **Frame generation** | Makes frames between the real ones: 2x, 3x, 4x |
-| **DLSS 5** | Light and material on faces and cars. At 50% it fits an 8 GB card |
+| **DLSS 5** | Light and material on faces and cars. At 100% it is sharpest. 50% gives about 4 real frames back on an RTX 5060 |
 | **Texture quality** | Drop it one step first if the card is full |
 | **Draw distance**, **Pedestrian density**, **Traffic density** | How far and how crowded. Lower is smoother |
 | **Show changed** | Only what you changed |
 | **Reset section** | That page back to its defaults |
 
-## 🚀 Performance
+## 🚀 Graphics page
 
 | Button | What it does |
 |---|---|
@@ -48,7 +51,7 @@ Six groups: **Graphics, Display, Controls, Game, Launcher, Advanced**. The ones 
 | **Performance / Cinema** | Two moods: the city, or the story |
 | **Copy the save before every game** | Only when it changed. The ten newest stay |
 | **Boost while playing** | Windows at high performance, then back as it was. No overclocking |
-| **The new engine** | On: 6.2. Off: 6.1 |
+| **Engine** | Native looks best. Classic takes less card memory. Auto picks for your card |
 | **Frame guard** | For weak cards on the older engine. Draws nearer when frames drop |
 | **Road detail at speed** | Keeps the road sharp when you drive fast, when there is room |
 | **DLSS 5 on Jason, Lucia and their cars** | Keeps it on the leads. For the older engine |
@@ -65,22 +68,20 @@ Six groups: **Graphics, Display, Controls, Game, Launcher, Advanced**. The ones 
 |---|---|
 | **The Leonida Martini** | A front page about your last game |
 | **Challenge of the week** | One a week. It counts itself |
-| **The road to Martini 10** | What comes next, closed by numbers and not by promises |
 | **Packs of mods** | Real life, Action, Cinema: switches groups of your installed mods |
 | **A code for a friend** | Your settings as one line of text |
-| **Will it run on that card?** | Pick a card, get an answer |
-| **Three presses** | Set up in three questions |
 | **Streaming** | Hides folders and names, and gives OBS your frames and time |
 | **Album** | Photos from the in-game phone. One of them can live behind Home |
 
 ## 💾 The rest
 
-- **Mods.** Search, filter and switch. See the [mods guide](MODS.md).
-- **Online.** VI:MP is a separate program. Public servers belong to other people.
+- **Mods.** Search, filter and switch, and update with one press. See the [mods guide](MODS.md).
+- **Multiplayer.** Two on one screen, or online with VI:MP, a separate program by its own authors.
+- **Loot map.** Where things are, here and on your phone. Tick what you found.
 - **Trophies.** Fourteen of Martini's own, on your PC only.
 - **Cleaner.** Old files and logs. Never saves, mods or settings.
 - **Saves.** Back up now, bring one back, or find progress that went missing.
-- **Look.** Sunset, Pitch or Mood Indigo, six colours or your own, light or dark, glow, glass and less motion.
+- **Look.** Dark or light, six colours or your own, and your own picture or video behind it.
 - **System.** Health check, the runtimes for your card, a benchmark, and the logs.
 
 ## 🎮 In the game
