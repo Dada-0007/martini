@@ -4,6 +4,10 @@ Open **Mods** in Martini. Every mod has a switch. Search by name, or show only w
 
 **A new mod?** Drag its `.asi` or `.zip` onto the window. **Want one game without mods?** Press **Play once without mods** at the foot of the page.
 
+**What is this mod?** Every mod Martini knows has a picture and two lines: what it does, and how to use it.
+
+**Something not working?** Press **Check my mods**. Martini reads the files and the last game's logs and tells you which mod, and what to do.
+
 **Switches count from the next start of the game.** Turning a mod off does not delete it, and it does not lose its tuning.
 
 ## Martini World: inside Martini
@@ -54,7 +58,7 @@ These are **not in the download**. Get each from its author. Once it is in the `
 
 | Mod | What it does |
 |---|---|
-| **Your radio** | Your own music in the car |
+| **Your radio** | Spotify, or YouTube in Chrome or Edge, as a station in the car. It is a switch on the Mods page: start your music, then turn the radio wheel to it. From GTA VI Spotify Radio by c4k3ss |
 | **Living weather** | The weather changes by itself |
 | **Home on wheels** | Buy an RV and furnish it, gym included |
 | **Fight club** | Fights with bets |
