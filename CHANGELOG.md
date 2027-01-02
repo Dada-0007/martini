@@ -1,5 +1,40 @@
 # Changelog
 
+## 8.2.0
+### Fixed
+- **Martini opens the game on a new PC.** In 8.0.0 and 8.1.0 a folder just unpacked looked for its engine in the wrong place, and Play ended after a moment. That was our mistake, and we are sorry. Nothing to set up now: unpack, choose the game's folder, press Play.
+- **Cards under 7 GB, and PCs without Resizable BAR, can start now.** Classic needs shaders of its own, and 8.0.0 and 8.1.0 came without them. They are inside now, and where the Native engine cannot run, Classic starts by itself.
+- **DLSS is found** wherever Martini put it.
+- **A new PC starts smooth.** On cards under 11 GB with a 1440p or 4K screen Martini starts at 1080p, and under 7 GB with what the card can hold. Your own settings are not touched.
+
+### Picture
+- **Depth and detail.** Hair, cloth, leaves, stone and cars stand out more. Faces and colours stay as they are. One switch.
+- **Mood.** The colours of the city's own lights: Hybrid, Neon or Violet, and it changes while you play. Off until you choose one. From Vice City Moods by justr4mzi.
+- **Cool colours.** Bluer and livelier, with no yellow, and the same in every picture. One switch, off until you choose it.
+- **Sharper hair and beards with DLSS.** DLSS now starts with its model K: single hairs, more of a face's detail, and calmer light on signs and walls. Model M is still there in the settings.
+- **As sharp as your card allows.** Martini can draw closer to full size where there is time and memory for it, and comes back down where there is not. Never below the quality you chose.
+- **Path tracing** for the strongest cards, as a switch.
+
+### Speed
+- **New engine,** with the work of its authors since 8.1.0 and shorter programs for your card.
+- **Play sooner,** from the second start on: the game opens when what it needs is ready, and the rest is prepared beside it.
+- **Native or Classic** in one button. Classic is inside the same file now.
+
+### Controllers
+- **Feel the road, hits and guns** on Xbox, GameSir and other controllers with two motors. Off, soft, on or strong.
+- **Aim by moving the controller,** for controllers with a motion sensor.
+
+### The launcher
+- **Your radio.** Spotify, or YouTube in Chrome or Edge, as a station in the car. One switch on the Mods page, off until you want it. From GTA VI Spotify Radio by c4k3ss.
+- **The Crew is inside.** A stronger Jason, a curvier Lucia, people who look at Jason as he walks by, and their own outfits on free roam. One switch on the Mods page, off until you want it.
+- **Every mod explained,** with its picture and how to use it.
+- **Check my mods.** Reads the files and the last logs, and says which mod is in the way.
+- **Loot map knows your save.** What you already found is ticked by the game's own count.
+- **Trophies** are read from your own game.
+- **Play on phone** has its own page.
+- **Tell us how the game ran,** only if you say yes. Parts, settings, mods, frames and the log, without names and folders. So we can fix what breaks on your PC.
+
+
 ## 8.1.0
 ### Fixed
 - **Play starts the game on every PC.** 8.0.0 looked for a folder that only our own PC had, so Play could end without a word. Sorry for that.
