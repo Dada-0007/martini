@@ -29,13 +29,14 @@ Six groups: **Graphics, Display, Controls, Game, Launcher, Advanced**. The ones 
 
 | Setting | In plain words |
 |---|---|
-| **Better picture** | Eight switches, each on its own: sharper textures, sharper sun shadows, steady light, finer hair and beards, people in detail from further, soft tree shadows, clean colours, full reflections |
+| **Better picture** | Ten switches, each on its own: sharper textures, sharper sun shadows, steady light, finer hair and beards, people in detail from further, hair in lamp shadows, clear leaves and string lights, soft tree shadows, clean colours, full reflections |
+| **Copy my code**, **Use a code** | Your settings as one line of text, with Undo |
 | **Best for you** | The best choice for your card beside every setting, or all of them in one press, with Undo |
 | **Quality preset** | Max FPS, Performance, Balanced, Quality or your own mix |
 | **Console quality** | Which console's picture to follow: Series S is lighter, Series X is richer, PS5 Pro and PS5 Pro RT are for 12 GB cards and more |
 | **DLSS preset** | Which DLSS model draws the picture |
 | **Upscaling mode** | Draws smaller and rebuilds it sharp. The biggest help for a small card |
-| **Frame generation** | Makes frames between the real ones: 2x, 3x, 4x |
+| **Frame generation** | Makes frames between the real ones: 2x, 3x, 4x, and on RTX 50 also 5x, 6x and **Dynamic**, which makes as many as your screen can show |
 | **DLSS 5** | Light and material on faces and cars. At 100% it is sharpest. 50% gives about 4 real frames back on an RTX 5060 |
 | **Texture quality** | Drop it one step first if the card is full |
 | **Draw distance**, **Pedestrian density**, **Traffic density** | How far and how crowded. Lower is smoother |
@@ -75,7 +76,7 @@ Six groups: **Graphics, Display, Controls, Game, Launcher, Advanced**. The ones 
 
 ## 💾 The rest
 
-- **Mods.** Search, filter and switch, and update with one press. See the [mods guide](MODS.md).
+- **Mods.** Martini World in one switch. Drop a new mod on the window. Play once without mods. Search, filter and switch, and update with one press. See the [mods guide](MODS.md).
 - **Multiplayer.** Two on one screen, or online with VI:MP, a separate program by its own authors.
 - **Loot map.** Where things are, here and on your phone. Tick what you found.
 - **Trophies.** Fourteen of Martini's own, on your PC only.

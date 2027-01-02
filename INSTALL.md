@@ -8,17 +8,17 @@
 |---|---|
 | **Windows** | 10 or 11, 64-bit |
 | **Processor** | One with AVX2: Intel 4th generation, AMD Ryzen, or newer |
-| **Card** | NVIDIA RTX for the new engine. RTX 50 for 4x frame generation |
+| **Card** | NVIDIA RTX for the new engine. RTX 50 for 3x and more frame generation |
 | **Memory** | 16 GB or more is the comfortable place |
 | **Space** | About 8 GB free where Martini lives, for the first start. An SSD, please |
 | **The game** | Your own copy. Martini does not include it and cannot get it for you |
 
 ## Install it
 
-1. **Download** `Martini-8.0.0-win64.zip` and `SHA256SUMS.txt` from this repository's **Releases**. Nowhere else.
+1. **Download** `Martini-8.1.0-win64.zip` and `SHA256SUMS.txt` from this repository's **Releases**. Nowhere else.
 2. **Check it** (a good habit). Open PowerShell beside the file:
    ```powershell
-   Get-FileHash .\Martini-8.0.0-win64.zip -Algorithm SHA256
+   Get-FileHash .\Martini-8.1.0-win64.zip -Algorithm SHA256
    ```
    The long number has to match the one in `SHA256SUMS.txt`.
 3. **Unzip it** into a new, empty folder with a short name, such as `D:\Martini`. Not in the game's folder, and not over an older copy.
@@ -34,7 +34,7 @@
 ## Add the Crew (Sexier Jason, Sexier Lucia)
 
 1. Close the game.
-2. Unzip `Crew-Mods-8.0.0.zip` into the `mods` folder beside `Martini.exe`. Make the folder if it is not there.
+2. Unzip `Crew-Mods-8.1.0.zip` into the `mods` folder beside `Martini.exe`. Make the folder if it is not there.
 3. They need **ViceHook**, the loader most mods use. Get it from its author's page.
 4. Open **Mods** in Martini and switch on the ones you want.
 
@@ -42,7 +42,9 @@ What each one does is in the [mods guide](MODS.md).
 
 ## Update
 
-Close the game and Martini, unzip the new version into its **own** folder, and point it at the same game. Your saves are not in Martini's folder, so they stay. Keep the old folder until you like the new one.
+**From 8.0.0:** open Martini, press **Check for updates**, then **Update**. It is signed, it is checked, and the old one comes back if the new one will not open. Your mods, settings and saves stay.
+
+**From an older one:** close the game and Martini, unzip the new version into its **own** folder, and point it at the same game. Your saves are not in Martini's folder, so they stay. Keep the old folder until you like the new one.
 
 ## Remove
 

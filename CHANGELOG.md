@@ -1,5 +1,27 @@
 # Changelog
 
+## 8.1.0
+### Fixed
+- **Play starts the game on every PC.** 8.0.0 looked for a folder that only our own PC had, so Play could end without a word. Sorry for that.
+- **When something goes wrong, the full screen page says it.** Before, the message was hidden behind it.
+
+### Play
+- **Martini World.** More to do in the city, with one switch on the Mods page: work as a cop, live in an RV you furnish, sleep in your car, arrows on the road to your waypoint, street names.
+- **CribCrash.** Rent the flat on the map, for a night or a week, and sleep in its bed. You pay from your own cash.
+- **New Game Plus.** Start a new story and the game asks if you want your old weapons and part of your cash.
+- **Your story is safe.** Martini World stays quiet in missions, keeps its own small file, and writes nothing into your saves.
+
+### Picture and speed
+- **Dynamic frame generation** for RTX 50, and 5x and 6x. Dynamic makes as many frames as your screen can show.
+- **Steadier when memory fills.** Martini learns how much of the card Windows really leaves it, and stays under that. Before, a sudden turn could cut the frames in half for some seconds.
+- **Small lights at night and hair under street lamps** keep their shape. Each has its own switch.
+- **DLSS 5 in Natural** is the best choice now: skin stays warm and leaves stay green.
+
+### The launcher
+- **Drop a mod on the window.** A .asi or a .zip. Martini asks, then puts it in its place.
+- **Your settings as one code,** for a friend or another PC, with Undo.
+- **Play once without mods.** They are back the next time.
+
 ## 8.0.0
 ### Picture
 - **Better picture, eight switches.** Sharper textures, sharper sun shadows, steady light, finer hair and beards, people in detail from further away, soft tree shadows, clean colours, full reflections. Each one turns off by itself in Settings → Graphics.

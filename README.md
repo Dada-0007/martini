@@ -11,14 +11,14 @@
   <a href="https://dada-0007.github.io/martini/"><b>Website</b></a>
 </p>
 
-<p align="center"><sub><b>MARTINI 8.0.0 · FREE · OPEN SOURCE</b></sub></p>
+<p align="center"><sub><b>MARTINI 8.1.0 · FREE · OPEN SOURCE</b></sub></p>
 
 <h1 align="center">Small card?<br>Pull up a chair.</h1>
 
 <p align="center">Half <b>VODKA</b>, half <b>Tequila</b>,<br>shaken until 8 GB felt like plenty.</p>
 
 <p align="center">
-  <a href="https://github.com/Dada-0007/martini/releases/tag/v8.0.0"><img src="https://img.shields.io/badge/%E2%AC%87%20Download-8.0.0-FF5500?style=for-the-badge" alt="Download 8.0.0"></a>
+  <a href="https://github.com/Dada-0007/martini/releases/tag/v8.1.0"><img src="https://img.shields.io/badge/%E2%AC%87%20Download-8.1.0-FF5500?style=for-the-badge" alt="Download 8.1.0"></a>
   <a href="#your-card"><img src="https://img.shields.io/badge/What%20will%20my%20card%20do%3F-See%20your%20glass-3B1D5E?style=for-the-badge" alt="What will my card do?"></a>
 </p>
 
@@ -141,9 +141,24 @@ Your games in one row with their covers, full screen, from the sofa, with a cont
 
 <a name="the-crew"></a>
 
+## 🌴 Martini World: more to do in the city
+
+Inside Martini, one switch, on from the start. Quiet in missions, and it writes nothing into your saves.
+
+| | |
+|---|---|
+| 🚓 **Work as a cop** | Patrols, traffic stops, cases and chases. VCPDFR by Im2Slothy and contributors |
+| 🛏️ **CribCrash** | Rent the flat on the map, pay from your own cash, sleep in its bed. Ours |
+| ➕ **New Game Plus** | A new story with your old weapons. Ours |
+| 🚐 **Live in an RV** | Buy it, furnish it, sleep in it. That RV Life by Outlawzs |
+| 😴 **Sleep in your car** | In the back seat. CarSleep |
+| ➡️ **Arrows and street names** | On the road to your waypoint. Route Arrows by SpysyWeeb, and Street Names |
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
 ## 🕶️ The Crew: our own mods
 
-Tuned by eye, night after night, until nobody could say "that looks modded". Each with its own switch, in the optional `Crew-Mods-8.0.0.zip` on the [release page](https://github.com/Dada-0007/martini/releases/tag/v8.0.0).
+Tuned by eye, night after night, until nobody could say "that looks modded". Each with its own switch, in the optional `Crew-Mods-8.1.0.zip` on the [release page](https://github.com/Dada-0007/martini/releases/tag/v8.1.0).
 
 | Mod | What it does |
 |---|---|
@@ -173,13 +188,13 @@ Tuned by eye, night after night, until nobody could say "that looks modded". Eac
 
 | Step | |
 |:---:|---|
-| **1 · Download** | `Martini-8.0.0-win64.zip` and `SHA256SUMS.txt` from the [8.0.0 release](https://github.com/Dada-0007/martini/releases/tag/v8.0.0). |
+| **1 · Download** | `Martini-8.1.0-win64.zip` and `SHA256SUMS.txt` from the [8.1.0 release](https://github.com/Dada-0007/martini/releases/tag/v8.1.0). |
 | **2 · Unzip** | Into its own folder. Open `Martini.exe`. |
 | **3 · Point and press** | Point it at **your own copy** of the game, then **System → Runtimes → Install recommended**. |
 | **4 · Pick your glass** | Press your glass. Press **Play**. The first start prepares the graphics — go make a drink. |
 
 <p align="center">
-  <a href="https://github.com/Dada-0007/martini/releases/tag/v8.0.0"><img src="https://img.shields.io/badge/%E2%AC%87%20Download-8.0.0-FF5500?style=for-the-badge" alt="Download 8.0.0"></a>
+  <a href="https://github.com/Dada-0007/martini/releases/tag/v8.1.0"><img src="https://img.shields.io/badge/%E2%AC%87%20Download-8.1.0-FF5500?style=for-the-badge" alt="Download 8.1.0"></a>
   <a href="INSTALL.md"><img src="https://img.shields.io/badge/Full%20install-guide-3B1D5E?style=for-the-badge" alt="Full install guide"></a>
 </p>
 
@@ -189,12 +204,12 @@ Tuned by eye, night after night, until nobody could say "that looks modded". Eac
 |---|---|
 | **Windows** | 10 or 11, 64-bit |
 | **Processor** | AVX2 — Intel 4th generation, AMD Ryzen, or newer |
-| **Card** | NVIDIA RTX for the new engine · RTX 50 for 4x frame generation |
+| **Card** | NVIDIA RTX for the new engine · RTX 50 for 3x and more frame generation |
 | **Memory** | 16 GB or more is the comfortable place |
 | **Space** | 8 GB free on an SSD |
 | **The game** | Your own copy. Martini does not include it and cannot get it for you |
 
-<sub>AMD (RX 6000 and newer) and Intel Arc play on the older engine inside Martini. 🧪 Experimental — not tested yet.</sub>
+<sub>Radeon (RX 6000 and newer) and Intel Arc run on the same engine as GeForce. 🧪 Experimental: we test on GeForce only.</sub>
 
 > [!CAUTION]
 > The only real downloads are in **this repository's Releases**. If somebody sends you "Martini Pro Cracked Final", that is not a cocktail. That is a virus.
@@ -236,7 +251,7 @@ Open Martini. One button sets things safer, one turns off the mod that looks gui
 <details>
 <summary><b>Where do the mods come from?</b></summary>
 
-The Crew is ours, in the optional `Crew-Mods-8.0.0.zip`. Every other mod Martini knows stays with its author — the [mods guide](MODS.md) credits each one; get it from their page, their thanks.
+The Crew is ours, in the optional `Crew-Mods-8.1.0.zip`. Every other mod Martini knows stays with its author — the [mods guide](MODS.md) credits each one; get it from their page, their thanks.
 
 </details>
 

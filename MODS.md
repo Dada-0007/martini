@@ -2,7 +2,25 @@
 
 Open **Mods** in Martini. Every mod has a switch. Search by name, or show only what is on or off. If two mods do the same job, Martini tells you, so you can keep one.
 
+**A new mod?** Drag its `.asi` or `.zip` onto the window. **Want one game without mods?** Press **Play once without mods** at the foot of the page.
+
 **Switches count from the next start of the game.** Turning a mod off does not delete it, and it does not lose its tuning.
+
+## Martini World: inside Martini
+
+One switch on the **Mods** page, on from the start. Turn it off and its files leave the mods folder. It stays quiet in missions and writes nothing into your saves. If you already have one of these mods, Martini uses your copy.
+
+| What | How |
+|---|---|
+| **Work as a cop** | `LT` + d-pad right opens the police menu, or `M`. Patrols, traffic stops, cases, chases, a career. By **Im2Slothy** and contributors: [VCPDFR](https://github.com/Im2Slothy/VCPDFR) |
+| **CribCrash** | Look for the house on the map. Rent it at the door, sleep in the bed. Ours |
+| **New Game Plus** | Start a new story. When you can move, the game asks. Ours |
+| **Live in an RV** | Buy one, furnish it, sleep in it. **That RV Life** by **Outlawzs** |
+| **Sleep in your car** | In the back seat. **CarSleep** |
+| **Arrows on the road** | They lead to your waypoint. **Route Arrows** by **SpysyWeeb** |
+| **Street names** | The name of the street you are in. **Street Names** |
+
+All of it runs on **ViceHook** by **0x000NULL**. The licence of each is in `world/mods/scripts/martini-plus/licenses`.
 
 ## The Crew: ours
 
