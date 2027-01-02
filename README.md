@@ -11,14 +11,14 @@
   <a href="https://dada-0007.github.io/martini/"><b>Website</b></a>
 </p>
 
-<p align="center"><sub><b>MARTINI 8.1.0 · FREE · OPEN SOURCE</b></sub></p>
+<p align="center"><sub><b>MARTINI 8.2.0 · FREE · OPEN SOURCE</b></sub></p>
 
 <h1 align="center">Small card?<br>Pull up a chair.</h1>
 
 <p align="center">Half <b>VODKA</b>, half <b>Tequila</b>,<br>shaken until 8 GB felt like plenty.</p>
 
 <p align="center">
-  <a href="https://github.com/Dada-0007/martini/releases/tag/v8.1.0"><img src="https://img.shields.io/badge/%E2%AC%87%20Download-8.1.0-FF5500?style=for-the-badge" alt="Download 8.1.0"></a>
+  <a href="https://github.com/Dada-0007/martini/releases/tag/v8.2.0"><img src="https://img.shields.io/badge/%E2%AC%87%20Download-8.2.0-FF5500?style=for-the-badge" alt="Download 8.2.0"></a>
   <a href="#your-card"><img src="https://img.shields.io/badge/What%20will%20my%20card%20do%3F-See%20your%20glass-3B1D5E?style=for-the-badge" alt="What will my card do?"></a>
 </p>
 
@@ -158,7 +158,7 @@ Inside Martini, one switch, on from the start. Quiet in missions, and it writes 
 
 ## 🕶️ The Crew: our own mods
 
-Tuned by eye, night after night, until nobody could say "that looks modded". Each with its own switch, in the optional `Crew-Mods-8.1.0.zip` on the [release page](https://github.com/Dada-0007/martini/releases/tag/v8.1.0).
+Tuned by eye, night after night, until nobody could say "that looks modded". Each with its own switch, in the optional `Crew-Mods-8.2.0.zip` on the [release page](https://github.com/Dada-0007/martini/releases/tag/v8.2.0).
 
 | Mod | What it does |
 |---|---|
@@ -188,13 +188,13 @@ Tuned by eye, night after night, until nobody could say "that looks modded". Eac
 
 | Step | |
 |:---:|---|
-| **1 · Download** | `Martini-8.1.0-win64.zip` and `SHA256SUMS.txt` from the [8.1.0 release](https://github.com/Dada-0007/martini/releases/tag/v8.1.0). |
+| **1 · Download** | `Martini-8.2.0-win64.zip` and `SHA256SUMS.txt` from the [8.2.0 release](https://github.com/Dada-0007/martini/releases/tag/v8.2.0). |
 | **2 · Unzip** | Into its own folder. Open `Martini.exe`. |
 | **3 · Point and press** | Point it at **your own copy** of the game, then **System → Runtimes → Install recommended**. |
 | **4 · Pick your glass** | Press your glass. Press **Play**. The first start prepares the graphics — go make a drink. |
 
 <p align="center">
-  <a href="https://github.com/Dada-0007/martini/releases/tag/v8.1.0"><img src="https://img.shields.io/badge/%E2%AC%87%20Download-8.1.0-FF5500?style=for-the-badge" alt="Download 8.1.0"></a>
+  <a href="https://github.com/Dada-0007/martini/releases/tag/v8.2.0"><img src="https://img.shields.io/badge/%E2%AC%87%20Download-8.2.0-FF5500?style=for-the-badge" alt="Download 8.2.0"></a>
   <a href="INSTALL.md"><img src="https://img.shields.io/badge/Full%20install-guide-3B1D5E?style=for-the-badge" alt="Full install guide"></a>
 </p>
 
@@ -251,7 +251,7 @@ Open Martini. One button sets things safer, one turns off the mod that looks gui
 <details>
 <summary><b>Where do the mods come from?</b></summary>
 
-The Crew is ours, in the optional `Crew-Mods-8.1.0.zip`. Every other mod Martini knows stays with its author — the [mods guide](MODS.md) credits each one; get it from their page, their thanks.
+The Crew is ours, in the optional `Crew-Mods-8.2.0.zip`. Every other mod Martini knows stays with its author — the [mods guide](MODS.md) credits each one; get it from their page, their thanks.
 
 </details>
 
