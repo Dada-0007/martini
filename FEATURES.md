@@ -29,7 +29,10 @@ Six groups: **Graphics, Display, Controls, Game, Launcher, Advanced**. The ones 
 
 | Setting | In plain words |
 |---|---|
-| **Better picture** | Ten switches, each on its own: sharper textures, sharper sun shadows, steady light, finer hair and beards, people in detail from further, hair in lamp shadows, clear leaves and string lights, soft tree shadows, clean colours, full reflections |
+| **Better picture** | Eleven switches, each on its own: depth and detail, sharper textures, sharper sun shadows, steady light, finer hair and beards, people in detail from further, hair in lamp shadows, clear leaves and string lights, soft tree shadows, clean colours, full reflections |
+| **Mood** | The colours of the city's own lights: the game's own, Hybrid (neon by day, violet at night), Neon or Violet. Changes while you play |
+| **Cool colours** | Bluer and livelier, with no yellow, the same in every picture. Off until you choose it |
+| **Controller feel** | The road, hits and guns in your hands, and aiming by moving the controller |
 | **Copy my code**, **Use a code** | Your settings as one line of text, with Undo |
 | **Best for you** | The best choice for your card beside every setting, or all of them in one press, with Undo |
 | **Quality preset** | Max FPS, Performance, Balanced, Quality or your own mix |
@@ -52,7 +55,10 @@ Six groups: **Graphics, Display, Controls, Game, Launcher, Advanced**. The ones 
 | **Performance / Cinema** | Two moods: the city, or the story |
 | **Copy the save before every game** | Only when it changed. The ten newest stay |
 | **Boost while playing** | Windows at high performance, then back as it was. No overclocking |
-| **Engine** | Native looks best. Classic takes less card memory. Auto picks for your card |
+| **Engine** | Native looks best. Classic takes less card memory. Auto picks for your card, and where Native cannot run Classic starts by itself |
+| **Play sooner** | From the second start on, opens the game when what it needs is ready and prepares the rest beside it |
+| **Draw nearer to full size** | Sharper where your card has room, never below the quality you chose |
+| **Path tracing** | For the strongest cards |
 | **Frame guard** | For weak cards on the older engine. Draws nearer when frames drop |
 | **Road detail at speed** | Keeps the road sharp when you drive fast, when there is room |
 | **DLSS 5 on Jason, Lucia and their cars** | Keeps it on the leads. For the older engine |
@@ -61,6 +67,7 @@ Six groups: **Graphics, Display, Controls, Game, Launcher, Advanced**. The ones 
 | **Clean the picture before DLSS** | Try it if you see black squares |
 | **Memory renewal** | Gives back memory in long sessions |
 | **Open in full screen**, **Find covers by itself**, **Sounds** | The sofa screen's own switches |
+| **Tell us how the game ran** | Martini asks once, and it is off until you say yes. After a game it sends your PC's parts, settings, mod names, frames and that game's log, with names and folders taken out, to the maker's own table at Google. Stop it any time |
 | **Send a report** | One ZIP, cleaned of names and folders, saved on your PC. Nothing is sent |
 
 ## 🎁 More
@@ -76,7 +83,10 @@ Six groups: **Graphics, Display, Controls, Game, Launcher, Advanced**. The ones 
 
 ## 💾 The rest
 
-- **Mods.** Martini World in one switch. Drop a new mod on the window. Play once without mods. Search, filter and switch, and update with one press. See the [mods guide](MODS.md).
+- **Play on phone.** Your PC plays, your phone shows it.
+- **Loot map.** What you found is ticked by itself.
+- **Trophies.** Yours, from your own game.
+- **Mods.** A picture and two lines for each, and **Check my mods** when something is wrong. Martini World in one switch. Drop a new mod on the window. Play once without mods. Search, filter and switch, and update with one press. See the [mods guide](MODS.md).
 - **Multiplayer.** Two on one screen, or online with VI:MP, a separate program by its own authors.
 - **Loot map.** Where things are, here and on your phone. Tick what you found.
 - **Trophies.** Fourteen of Martini's own, on your PC only.
